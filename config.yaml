@@ -1,0 +1,68 @@
+# Kalike configuration. Paths are relative to this file.
+# Swapping the lead model = reorder `models:` (or pass --model NAME).
+
+runner:
+  # llama_main built for this machine. On the Pi bundle this becomes bin/pi/llama_main.
+  binary: bin/host/llama_main
+  # llama_main flag names, confirmed with `llama_main --help` (ExecuTorch v1.6.0, see docs/PHASE1_NOTES.md).
+  flags:
+    model: --model_path
+    tokenizer: --tokenizer_path
+    prompt: --prompt
+    max_new_tokens: --max_new_tokens
+    temperature: --temperature
+    threads: --cpu_threads
+
+# Fallback chain, in priority order. The pipeline tries the first model, then falls back down the list.
+models:
+  # Lead: Qwen3-1.7B. 10-passage laptop bench (docs/MODEL_CHOICE.md): alone it passed 6/10 lessons
+  # (8/10 after the parser fix, re-scored) vs 4/10 for Llama 3.2 1B; summaries 9/10 first try vs 6/10.
+  - name: qwen3_17b
+    family: qwen3
+    pte: models/qwen3_17b/qwen3_1_7b_8da4w.pte
+    tokenizer: models/qwen3_17b/tokenizer.json
+    quantisation: 8da4w
+  # Fallback: Llama 3.2 1B SpinQuant. Faster per token, and it passed passages Qwen failed (05, 09).
+  - name: llama32_1b
+    family: llama3
+    pte: models/llama32_1b_spinquant_community/Llama-3.2-1B-Instruct-SpinQuant_INT4_EO8.pte
+    tokenizer: models/llama32_1b_spinquant_community/tokenizer.model
+    quantisation: spinquant_int4_eo8
+
+# Available with --model NAME (and in bench), but not part of the automatic fallback chain.
+extra_models:
+  - name: qwen3_06b
+    family: qwen3
+    pte: models/qwen3_06b/qwen3_0_6b_8da4w.pte
+    tokenizer: models/qwen3_06b/tokenizer.json
+    quantisation: 8da4w
+  - name: llama32_1b_qlora
+    family: llama3
+    pte: models/llama32_1b_qlora_community/Llama-3.2-1B-Instruct-QLORA_INT4_EO8.pte
+    tokenizer: models/llama32_1b_qlora_community/tokenizer.model
+    quantisation: qlora_int4_eo8
+
+generation:
+  threads: 4
+  # Max context the .pte files were exported with (export.max_seq_length). llama_main reads the
+  # limit from the .pte itself (its --seq_len flag is deprecated); we use this to cap max_new_tokens.
+  seq_len: 2048
+  max_new_tokens:
+    summary: 160
+    quiz: 320
+  temperature: 0          # first attempt: greedy, reproducible
+  retry_temperature: 0.3  # retries only
+  # Per llama_main call. A guard against hangs, not a speed target: 120 s was too tight for a slow
+  # device (arm64 emulation timed out every call); a real Pi 5 call should take far less.
+  timeout_s: 300
+
+pipeline:
+  retries: 2
+
+thresholds:
+  grounding: 80           # rapidfuzz partial_ratio, 0-100
+  summary_copy: 95        # a summary sentence scoring >= this against a passage sentence counts as copied
+  duplicate_question: 85
+  summary_max_sentence_words: 25
+  summary_support: 0.5    # share of a summary sentence's content words that must appear in the passage
+  answer_max_words: 12

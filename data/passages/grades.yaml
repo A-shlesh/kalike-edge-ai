@@ -1,0 +1,11 @@
+# Class (grade) for each passage, used by `kalike bench`. Same as the Class column in README.md.
+01.txt: 6
+02.txt: 5
+03.txt: 8
+04.txt: 9
+05.txt: 6
+06.txt: 8
+07.txt: 7
+08.txt: 5
+09.txt: 8
+10.txt: 6

@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Secrets (none are needed today; see .env.example)
+.env
+.env.*
+!.env.example
+
+# Model weights and tokenizers (1+ GB each; see models/README.md)
+models/*
+!models/README.md
+!models/CHECKSUMS.txt
+*.pte
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+
+# Build outputs (llama_main runner, bundles, wheels)
+bin/
+build/
+dist/
+cmake-out*/
+wheelhouse/
+*.tar.gz
+*.zip
+*.whl
+
+# Run-time data and logs
+results/cache/
+results/pi_lessons/
+results/event/
+data/event/
+tests/torture/sim_tmp/
+*.log
+!results/*.log
+!results/**/*.log
+nohup.out
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

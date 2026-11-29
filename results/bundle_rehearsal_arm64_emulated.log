@@ -1,0 +1,93 @@
+debconf: delaying package configuration, since apt-utils is not installed
+== container: aarch64, ldd (Debian GLIBC 2.36-9+deb12u14) 2.36, Python 3.11.2
+venv module present
+== step 1: copy + extract
+== step 2: verify
+copy OK
+== step 3: setup (network is still on in this container; setup uses --no-index so it never downloads)
+
+== Python 3.11.2, wheels from wheelhouse/cp311
+The virtual environment was not created successfully because ensurepip is not
+available.  On Debian/Ubuntu systems, you need to install the python3-venv
+package using the following command.
+
+    apt install python3.11-venv
+
+You may need to use sudo with that command.  After installing the python3-venv
+package, recreate your virtual environment.
+
+Failing command: /root/kalike_bundle/.venv/bin/python3
+
+packages OK
+
+== Runner
+current: bin/pi5-clang-kleidion/llama_main
+available:
+  pi5-clang-kleidioff
+  pi5-clang-kleidion
+
+== CPU governor
+
+== Preflight
+✓ Host: laptop (aarch64, 12 CPUs)
+✓ GLIBC: binary needs 2.34, system has 2.36
+✓ llama_main runs: /root/kalike_bundle/bin/pi5-clang-kleidion/llama_main
+✓ qwen3_17b model: 1148.4 MB, sha256 matches
+✓ qwen3_17b tokenizer: 10.9 MB, sha256 matches
+✓ llama32_1b model: 1083.3 MB, sha256 matches
+✓ llama32_1b tokenizer: 2.1 MB, sha256 matches
+✓ Python packages: numpy, rapidfuzz, textstat, yaml, psutil, rich, nltk
+✓ Reading-level dictionary: CMU dictionary found (offline)
+✓ Free RAM: 8468 MB available
+! CPU temperature: cannot read (no vcgencmd or thermal zone)
+! Throttling: cannot check (no vcgencmd: not a Raspberry Pi?)
+! CPU governor: cannot read (no cpufreq on this system)
+! Network: default route via eth0
+    fix: For the demo, turn Wi-Fi off and unplug Ethernet: Kalike needs no network.
+✓ Smoke test: qwen3_17b: 'Paris.' in 68.2 s (load 35.061 s, first token 20191.938 s, 1.0 tok/s, peak 1993.4 
+MB)
+
+READY: 0 problem(s), 4 warning(s).
+== step 6: one lesson
+╭────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Kalike  offline study companion                                                                            │
+│ Model: qwen3_17b (8da4w)   Threads: 4   Host: laptop                                                       │
+│ Inference: on this device (ExecuTorch, XNNPACK, CPU)   NETWORK ON ✗ (default route via eth0): turn Wi-Fi   │
+│ off for the demo                                                                                           │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────── Could not make a fully valid lesson ────────────────────────────────────╮
+│ Summary: Runner failed: llama_main timed out after 120 s and was stopped. Fix: raise generation.timeout_s  │
+│ in config.yaml, or lower max_new_tokens.                                                                   │
+│ Quiz: Runner failed: llama_main timed out after 120 s and was stopped. Fix: raise generation.timeout_s in  │
+│ config.yaml, or lower max_new_tokens.                                                                      │
+│ summary: qwen3_17b failed after 1 attempt(s): Runner failed: llama_main timed out after 120 s and was      │
+│ stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens.                          │
+│ summary: llama32_1b failed after 1 attempt(s): Runner failed: llama_main timed out after 120 s and was     │
+│ stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens.                          │
+│ quiz: qwen3_17b failed after 1 attempt(s): Runner failed: llama_main timed out after 120 s and was         │
+│ stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens.                          │
+│ quiz: llama32_1b failed after 1 attempt(s): Runner failed: llama_main timed out after 120 s and was        │
+│ stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens.                          │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────── SUMMARY  (for Class 8) ──────────────────────────────────────────╮
+│ (no summary)                                                                                               │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────── QUIZ ───────────────────────────────────────────────────╮
+│ (no questions)                                                                                             │
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+         METRICS (measured in this run)          
+┏━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃                       ┃   Summary ┃      Quiz ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━┩
+│ Model (final attempt) │ qwen3_17b │ qwen3_17b │
+│ Model load time       │       n/a │       n/a │
+│ Time to first token   │       n/a │       n/a │
+│ Generation speed      │       n/a │       n/a │
+│ Attempts              │         2 │         2 │
+│ Time, all attempts    │   240.8 s │   240.3 s │
+└───────────────────────┴───────────┴───────────┘
+  End-to-end time         481.5 s    
+  Peak memory (RAM)       1993.1 MB  
+  Model file qwen3_17b    1148.4 MB  
+Logged to results/runs.jsonl as run ab88c9864fd9.
+EXIT=1

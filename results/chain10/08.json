@@ -1,0 +1,181 @@
+{
+  "lesson": {
+    "run_id": "7707ffd212b1",
+    "passage_id": "08",
+    "grade": 5,
+    "passed": true,
+    "key_sentences": [
+      "\"Would you like a book?\" he asked Meena.",
+      "Then he asked Meena to read the next line.",
+      "She read it slowly, word by word.",
+      "From that day, Meena waited for Tuesdays and Fridays.",
+      "On her last day in the hospital, she gave Mr Joseph a drawing of the trolley with a turtle sitting on top of the books."
+    ],
+    "summary": "He asked Meena to read the next line. Meena read slowly, word by word. From then on, Meena waited for Tuesdays and Fridays. She gave Mr Joseph a drawing of the trolley with a turtle.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "How long had Meena been in the children's ward of the district hospital?",
+        "answer": "three weeks"
+      },
+      {
+        "type": "true_false",
+        "q": "Meena had already started her first one.",
+        "answer": "True"
+      },
+      {
+        "type": "fill_blank",
+        "q": "Meena was looking out of the window at the neem tree and counted the crows sitting on its ____.",
+        "answer": "branches"
+      }
+    ],
+    "grounding": [
+      100.0,
+      92.1,
+      87.5
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 11.924,
+      "stats": {
+        "model_load_s": 4.19,
+        "ttft_s": 3.742,
+        "prefill_s": 3.742,
+        "inference_s": 7.083,
+        "prefill_tok_s": 53.1801,
+        "decode_tok_s": 14.6663,
+        "prompt_tokens": 199,
+        "generated_tokens": 49
+      },
+      "peak_rss_mb": 1942.7
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 3,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          92.1,
+          87.5
+        ],
+        "notes": [
+          "Assembled from valid questions across 3 attempts (written by: qwen3_17b, qwen3_17b, qwen3_17b)."
+        ]
+      },
+      "wall_time_s": 89.511,
+      "stats": {
+        "model_load_s": 3.04,
+        "ttft_s": 13.216,
+        "prefill_s": 13.216,
+        "inference_s": 25.679,
+        "prefill_tok_s": 55.6901,
+        "decode_tok_s": 8.3447,
+        "prompt_tokens": 736,
+        "generated_tokens": 104
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "fallback_log": [],
+    "total_wall_time_s": 101.442,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "models_used": [
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-12T15:14:53+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "7707ffd212b1",
+    "passage_id": "08",
+    "grade": 5,
+    "passed": true,
+    "models": [
+      "qwen3_17b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 11.9,
+      "model_load_s": 4.19,
+      "ttft_s": 3.742,
+      "decode_tok_s": 14.7,
+      "prompt_tokens": 199,
+      "generated_tokens": 49,
+      "peak_rss_mb": 1942.7
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 3,
+      "generation_s": 89.5,
+      "model_load_s": 3.04,
+      "ttft_s": 13.216,
+      "decode_tok_s": 8.3,
+      "prompt_tokens": 736,
+      "generated_tokens": 104,
+      "peak_rss_mb": 1942.9
+    },
+    "end_to_end_s": 101.4,
+    "peak_rss_mb": 1942.9,
+    "grounding": [
+      100.0,
+      92.1,
+      87.5
+    ],
+    "grounding_avg": 93.2,
+    "readability": {
+      "passage": {
+        "fk_grade": 3.5,
+        "words": 266,
+        "sentences": 24,
+        "avg_sentence_words": 11.1,
+        "class_level": 4
+      },
+      "summary": {
+        "fk_grade": 2.7,
+        "words": 35,
+        "sentences": 4,
+        "avg_sentence_words": 8.8,
+        "class_level": 3
+      }
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

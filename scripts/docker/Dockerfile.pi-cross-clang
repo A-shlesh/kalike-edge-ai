@@ -1,0 +1,7 @@
+# Same Debian 12 bookworm cross environment, plus clang 16 (from bookworm's own repository).
+# clang cross-compiles with --target=aarch64-linux-gnu against the same Debian aarch64 GLIBC 2.36 /
+# libstdc++ 12 as the GCC build. Used because GCC 12.2 crashes on one KleidiAI file.
+FROM kalike-pi-cross:bookworm
+
+RUN apt-get update && apt-get install -y --no-install-recommends clang-16 \
+    && rm -rf /var/lib/apt/lists/* && clang-16 --version

@@ -1,0 +1,18 @@
+== 06 (Class 8) — PASSED, 103.4 s, models: llama32_1b, qwen3_17b
+
+SUMMARY (llama32_1b, attempts 2):
+The Constitution of India is the longest written constitution of any country in the world. It came into force on 26 January 1950. India became a republic on that day. The Constitution gives every citizen certain Fundamental Rights.
+
+QUIZ (attempts 4):
+  1. [recall] What is the purpose of a constitution?
+     answer: to tell how a country will be governed   (grounding 97.4, by llama32_1b)
+  2. [true_false] India became independent on 15 August 1947.
+     answer: True   (grounding 100.0, by llama32_1b)
+  3. [true_false] The Constitution came into force on 26 January 1950.
+     answer: True   (grounding 100.0, by qwen3_17b)
+
+quiz notes: Assembled from valid questions across 4 attempts (written by: llama32_1b, llama32_1b, qwen3_17b).
+
+Fallback log:
+  quiz: llama32_1b failed after 3 attempt(s): Question 2 is not supported by the passage (grounding 0.0 < 80).
+exit=0

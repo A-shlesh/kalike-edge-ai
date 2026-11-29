@@ -1,0 +1,188 @@
+{
+  "lesson": {
+    "run_id": "a0d4e731ea05",
+    "passage_id": "t7_table_as_text",
+    "grade": 6,
+    "passed": true,
+    "key_sentences": [
+      "Our food contains different nutrients.",
+      "Each nutrient does a different job in the body.",
+      "| Nutrient | Found in | What it does | |---------------|-----------------------------------|-----------------------------------| | Carbohydrates | rice, wheat, potatoes, sugar | give energy | | Proteins | dal, eggs, milk, fish, beans | help the body grow and repair | | Fats | oil, butter, ghee, nuts | give energy and keep us warm | | Vitamin C | oranges, amla, lemons, tomatoes | protects against infections | | Calcium | milk, curd, ragi, green vegetables| builds strong bones and teeth | | Iron | spinach, jaggery, dates, meat | helps the blood carry oxygen |",
+      "Water helps to carry nutrients around the body and removes waste.",
+      "Roughage, found in fruits, vegetables and whole grains, helps the body to digest food."
+    ],
+    "summary": "Our food is made up of different nutrients. Each nutrient helps the body in different ways. Carbohydrates give energy, proteins help the body grow, and fats keep us warm. Vitamin C protects against infections, calcium builds strong bones, and iron helps the blood carry oxygen.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "What does a balanced diet include?",
+        "answer": "all the nutrients"
+      },
+      {
+        "type": "true_false",
+        "q": "Does water help carry nutrients around the body?",
+        "answer": "True"
+      },
+      {
+        "type": "true_false",
+        "q": "Does too little vitamin C cause scurvy?",
+        "answer": "True"
+      }
+    ],
+    "grounding": [
+      100.0,
+      91.5,
+      89.5
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 5,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 79.449,
+      "stats": {
+        "model_load_s": 2.278,
+        "ttft_s": 4.617,
+        "prefill_s": 4.617,
+        "inference_s": 7.716,
+        "prefill_tok_s": 68.4427,
+        "decode_tok_s": 17.7477,
+        "prompt_tokens": 316,
+        "generated_tokens": 55
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 2,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          91.5,
+          89.5
+        ],
+        "notes": [
+          "Assembled from valid questions across 2 attempts (written by: qwen3_17b, qwen3_17b, qwen3_17b)."
+        ]
+      },
+      "wall_time_s": 58.481,
+      "stats": {
+        "model_load_s": 4.078,
+        "ttft_s": 14.008,
+        "prefill_s": 14.008,
+        "inference_s": 26.511,
+        "prefill_tok_s": 47.1159,
+        "decode_tok_s": 7.35823,
+        "prompt_tokens": 660,
+        "generated_tokens": 92
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "fallback_log": [
+      "summary: qwen3_17b failed after 3 attempt(s): Summary has 17 sentences; needs 2-6."
+    ],
+    "total_wall_time_s": 137.943,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "models_used": [
+      "llama32_1b",
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T03:05:31+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "a0d4e731ea05",
+    "passage_id": "t7_table_as_text",
+    "grade": 6,
+    "passed": true,
+    "models": [
+      "llama32_1b",
+      "qwen3_17b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "quantisation": {
+      "llama32_1b": "spinquant_int4_eo8",
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "llama32_1b": 1083.3,
+      "qwen3_17b": 1148.4
+    },
+    "threads": 4,
+    "summary": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 5,
+      "generation_s": 79.4,
+      "model_load_s": 2.278,
+      "ttft_s": 4.617,
+      "decode_tok_s": 17.7,
+      "prompt_tokens": 316,
+      "generated_tokens": 55,
+      "peak_rss_mb": 1942.9
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 2,
+      "generation_s": 58.5,
+      "model_load_s": 4.078,
+      "ttft_s": 14.008,
+      "decode_tok_s": 7.4,
+      "prompt_tokens": 660,
+      "generated_tokens": 92,
+      "peak_rss_mb": 1942.9
+    },
+    "end_to_end_s": 137.9,
+    "peak_rss_mb": 1942.9,
+    "grounding": [
+      100.0,
+      91.5,
+      89.5
+    ],
+    "grounding_avg": 93.7,
+    "readability": {
+      "passage": {
+        "fk_grade": 10.1,
+        "words": 181,
+        "sentences": 11,
+        "avg_sentence_words": 16.5,
+        "class_level": 10
+      },
+      "summary": {
+        "fk_grade": 8.2,
+        "words": 45,
+        "sentences": 4,
+        "avg_sentence_words": 11.2,
+        "class_level": 8
+      },
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

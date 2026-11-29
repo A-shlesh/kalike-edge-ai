@@ -1,0 +1,10 @@
+<|im_start|>user
+What is the capital of France? Answer in one word.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+Paris.<|im_end|>
+
+PyTorchObserver {"prefill_token_per_sec":16.9492,"decode_token_per_sec":16.3934,"prompt_tokens":23,"generated_tokens":3,"model_load_start_ms":1794485990904,"model_load_end_ms":1794486009543,"inference_start_ms":1794486009543,"inference_end_ms":1794486011083,"model_execution_start_ms":1794486011027,"model_execution_end_ms":1794486011083,"prompt_eval_end_ms":1794486010900,"first_token_ms":1794486010900,"aggregate_sampling_time_ms":1,"aggregate_model_execution_time_ms":1536,"SCALING_FACTOR_UNITS_PER_SECOND":1000}

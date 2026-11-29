@@ -1,0 +1,187 @@
+{
+  "lesson": {
+    "run_id": "acce953345b8",
+    "passage_id": "06",
+    "grade": 8,
+    "passed": true,
+    "key_sentences": [
+      "The Constitution of India is the longest written constitution of any country in the world.",
+      "This day is now celebrated as Constitution Day.",
+      "The Constitution came into force on 26 January 1950, and since then 26 January has been celebrated every year as Republic Day.",
+      "On that day India became a republic.",
+      "The Constitution gives every citizen certain Fundamental Rights."
+    ],
+    "summary": "The Constitution of India is the longest written constitution in the world. It was celebrated every year on 26 January as Republic Day. It became a republic on that day. Citizens have certain basic rights in the Constitution.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "What year did India become independent?",
+        "answer": "1947"
+      },
+      {
+        "type": "true_false",
+        "q": "The Constitution came into force on 26 January 1950.",
+        "answer": "True"
+      },
+      {
+        "type": "recall",
+        "q": "What is the purpose of a constitution?",
+        "answer": "to tell how a country will be governed"
+      }
+    ],
+    "grounding": [
+      100.0,
+      100.0,
+      97.4
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 11.69,
+      "stats": {
+        "model_load_s": 3.611,
+        "ttft_s": 3.588,
+        "prefill_s": 3.588,
+        "inference_s": 7.229,
+        "prefill_tok_s": 55.7414,
+        "decode_tok_s": 13.1832,
+        "prompt_tokens": 200,
+        "generated_tokens": 48
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 4,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          100.0,
+          97.4
+        ],
+        "notes": [
+          "Assembled from valid questions across 4 attempts (written by: qwen3_17b, qwen3_17b, llama32_1b)."
+        ]
+      },
+      "wall_time_s": 103.948,
+      "stats": {
+        "model_load_s": 2.347,
+        "ttft_s": 9.616,
+        "prefill_s": 9.616,
+        "inference_s": 16.501,
+        "prefill_tok_s": 68.0116,
+        "decode_tok_s": 14.5243,
+        "prompt_tokens": 654,
+        "generated_tokens": 100
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "fallback_log": [
+      "quiz: qwen3_17b failed after 3 attempt(s): Question 2 is fill_blank but has 0 blanks; needs exactly one ____.; Question 2 answer has 15 words (max 12)."
+    ],
+    "total_wall_time_s": 115.647,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "models_used": [
+      "qwen3_17b",
+      "llama32_1b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-12T15:11:09+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "acce953345b8",
+    "passage_id": "06",
+    "grade": 8,
+    "passed": true,
+    "models": [
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w",
+      "llama32_1b": "spinquant_int4_eo8"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4,
+      "llama32_1b": 1083.3
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 11.7,
+      "model_load_s": 3.611,
+      "ttft_s": 3.588,
+      "decode_tok_s": 13.2,
+      "prompt_tokens": 200,
+      "generated_tokens": 48,
+      "peak_rss_mb": 1942.8
+    },
+    "quiz": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 4,
+      "generation_s": 103.9,
+      "model_load_s": 2.347,
+      "ttft_s": 9.616,
+      "decode_tok_s": 14.5,
+      "prompt_tokens": 654,
+      "generated_tokens": 100,
+      "peak_rss_mb": 1942.9
+    },
+    "end_to_end_s": 115.6,
+    "peak_rss_mb": 1942.9,
+    "grounding": [
+      100.0,
+      100.0,
+      97.4
+    ],
+    "grounding_avg": 99.1,
+    "readability": {
+      "passage": {
+        "fk_grade": 8.5,
+        "words": 267,
+        "sentences": 21,
+        "avg_sentence_words": 12.7,
+        "class_level": 8
+      },
+      "summary": {
+        "fk_grade": 9.2,
+        "words": 38,
+        "sentences": 4,
+        "avg_sentence_words": 9.5,
+        "class_level": 9
+      }
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

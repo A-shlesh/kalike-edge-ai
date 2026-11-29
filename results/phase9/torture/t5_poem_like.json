@@ -1,0 +1,180 @@
+{
+  "lesson": {
+    "run_id": "369c29a89371",
+    "passage_id": "t5_poem_like",
+    "grade": 5,
+    "passed": true,
+    "key_sentences": [
+      "The sky turns grey above the field, the farmer looks up from his plough, the wind runs quickly through the trees and shakes the mango bough.",
+      "The river that was thin and slow now runs and sings along its way, the seeds that slept beneath the soil will turn to green some day.",
+      "So when the first rain comes again and paints the dusty village new, remember that the food we eat begins with every drop of dew."
+    ],
+    "summary": "The sky becomes grey. The farmer looks up. Wind shakes trees. Rain comes and food grows.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "What is the first word of the passage?",
+        "answer": "The"
+      },
+      {
+        "type": "true_false",
+        "q": "The dry brown earth begins to drink.",
+        "answer": "True"
+      },
+      {
+        "type": "recall",
+        "q": "What does the first rain symbolize?",
+        "answer": "the food we eat"
+      }
+    ],
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 2,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 24.418,
+      "stats": {
+        "model_load_s": 3.161,
+        "ttft_s": 4.417,
+        "prefill_s": 4.417,
+        "inference_s": 5.813,
+        "prefill_tok_s": 53.8827,
+        "decode_tok_s": 14.3266,
+        "prompt_tokens": 238,
+        "generated_tokens": 20
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 2,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "notes": [
+          "Assembled from valid questions across 2 attempts (written by: qwen3_17b, qwen3_17b, qwen3_17b)."
+        ]
+      },
+      "wall_time_s": 43.998,
+      "stats": {
+        "model_load_s": 3.182,
+        "ttft_s": 9.356,
+        "prefill_s": 9.356,
+        "inference_s": 19.391,
+        "prefill_tok_s": 56.755,
+        "decode_tok_s": 10.563,
+        "prompt_tokens": 531,
+        "generated_tokens": 106
+      },
+      "peak_rss_mb": 1942.7
+    },
+    "fallback_log": [],
+    "total_wall_time_s": 68.423,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "models_used": [
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T03:02:32+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "369c29a89371",
+    "passage_id": "t5_poem_like",
+    "grade": 5,
+    "passed": true,
+    "models": [
+      "qwen3_17b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 2,
+      "generation_s": 24.4,
+      "model_load_s": 3.161,
+      "ttft_s": 4.417,
+      "decode_tok_s": 14.3,
+      "prompt_tokens": 238,
+      "generated_tokens": 20,
+      "peak_rss_mb": 1942.9
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 2,
+      "generation_s": 44.0,
+      "model_load_s": 3.182,
+      "ttft_s": 9.356,
+      "decode_tok_s": 10.6,
+      "prompt_tokens": 531,
+      "generated_tokens": 106,
+      "peak_rss_mb": 1942.7
+    },
+    "end_to_end_s": 68.4,
+    "peak_rss_mb": 1942.9,
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "grounding_avg": 100.0,
+    "readability": {
+      "passage": {
+        "fk_grade": 8.7,
+        "words": 138,
+        "sentences": 6,
+        "avg_sentence_words": 23.0,
+        "class_level": 9
+      },
+      "summary": {
+        "fk_grade": -0.8,
+        "words": 16,
+        "sentences": 4,
+        "avg_sentence_words": 4.0,
+        "class_level": 1
+      },
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

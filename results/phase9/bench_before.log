@@ -1,0 +1,22 @@
+Bench on laptop: 10 lessons = 10 passages × 1 models × 1 thread settings × 1 repeats.
+Estimated time: about 13 min (qwen3_17b: 80 s/lesson (median of 24 earlier runs)).
+Passages: 01.txt (Class 6), 02.txt (Class 5), 03.txt (Class 8), 04.txt (Class 9), 05.txt (Class 6), 06.txt (Class 8), 
+07.txt (Class 7), 08.txt (Class 5), 09.txt (Class 8), 10.txt (Class 6)
+[1/10] 01.txt qwen3_17b 4t rep 1: pass, 41.5 s
+[2/10] 02.txt qwen3_17b 4t rep 1: pass, 108.9 s
+[3/10] 03.txt qwen3_17b 4t rep 1: pass, 38.6 s
+[4/10] 04.txt qwen3_17b 4t rep 1: pass, 38.2 s
+[5/10] 05.txt qwen3_17b 4t rep 1: FAIL, 106.1 s
+[6/10] 06.txt qwen3_17b 4t rep 1: pass, 70.2 s
+[7/10] 07.txt qwen3_17b 4t rep 1: pass, 66.7 s
+[8/10] 08.txt qwen3_17b 4t rep 1: pass, 124.1 s
+[9/10] 09.txt qwen3_17b 4t rep 1: FAIL, 137.7 s
+[10/10] 10.txt qwen3_17b 4t rep 1: FAIL, 105.0 s
+
+| Model | Quant | Threads | .pte MB | Load s | TTFT s | tok/s | End-to-end s | Peak RAM MB | Grounding avg | First-try 
+pass % | Pass % | FK grade drop | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| qwen3_17b | 8da4w | 4 | 1148.4 | 3.29 | 3.62 | 12.75 | 87.6 | 1942.85 | 99.0 | 30 | 70 | 0.7 | 10 |
+
+Results written to /root/kalike/results/results_20261113-032201.md
+EXIT=0

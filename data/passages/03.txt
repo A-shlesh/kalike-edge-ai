@@ -1,0 +1,9 @@
+When you roll a ball on the ground, it slows down and finally stops. A force acts against its motion. This force is called friction. Friction acts between two surfaces that are touching each other, and it always opposes motion.
+
+Friction happens because no surface is perfectly smooth. Even a surface that looks smooth has tiny bumps and hollows. When two surfaces touch, these bumps lock into each other. Rough surfaces have more bumps, so they produce more friction than smooth ones. Friction also increases when the two surfaces are pressed together more strongly.
+
+There are different kinds of friction. Static friction acts when we try to move an object that is at rest. Sliding friction acts when one object slides over another. Rolling friction acts when an object rolls over a surface. Rolling friction is the smallest of the three. This is why it is easier to pull a suitcase with wheels than to drag one without wheels.
+
+Friction is both a friend and a foe. We can walk only because friction stops our feet from slipping. Without friction, we could not hold a pen or light a matchstick, and the brakes of a bicycle would not work. However, friction also wears out the soles of shoes and the tyres of vehicles. It also produces heat, which wastes energy in machines.
+
+We can reduce friction by putting oil or grease, called lubricants, between moving parts. Ball bearings are used in bicycles and ceiling fans to reduce friction. To increase friction, the soles of sports shoes and the tyres of vehicles have deep grooves called treads.

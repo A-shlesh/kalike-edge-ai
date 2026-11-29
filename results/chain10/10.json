@@ -1,0 +1,179 @@
+{
+  "lesson": {
+    "run_id": "73d218b89552",
+    "passage_id": "10",
+    "grade": 6,
+    "passed": true,
+    "key_sentences": [
+      "Every evening at six o'clock, Ravi's grandmother lit an old brass lantern and hung it on a hook outside their house.",
+      "The house stood at the edge of the village, next to a narrow bridge over a stream.",
+      "\"Light the lantern every evening,\" she said, \"even when you think nobody needs it.\"",
+      "In the light of the lantern, he saw that the middle of the bridge had been washed away.",
+      "The next morning, Ravi told his grandmother what had happened."
+    ],
+    "summary": "Every evening at 6 o'clock, Ravi's grandmother lit a brass lantern and hung it outside the house. The house is by a bridge, next to a stream. The middle of the bridge was washed away. Ravi told his grandmother about it.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "When did Ravi light the lantern?",
+        "answer": "one night in July, it rained harder than Ravi had ever seen."
+      },
+      {
+        "type": "fill_blank",
+        "q": "The house stood at the edge of the village, next to a narrow bridge over a ____.",
+        "answer": "stream"
+      },
+      {
+        "type": "true_false",
+        "q": "Ravi was eleven years old, and he thought the lantern was a waste of kerosene.",
+        "answer": "True"
+      }
+    ],
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 11.958,
+      "stats": {
+        "model_load_s": 3.521,
+        "ttft_s": 3.952,
+        "prefill_s": 3.952,
+        "inference_s": 7.826,
+        "prefill_tok_s": 56.4271,
+        "decode_tok_s": 13.4228,
+        "prompt_tokens": 223,
+        "generated_tokens": 52
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 3,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "notes": []
+      },
+      "wall_time_s": 83.594,
+      "stats": {
+        "model_load_s": 3.231,
+        "ttft_s": 12.334,
+        "prefill_s": 12.334,
+        "inference_s": 24.634,
+        "prefill_tok_s": 56.024,
+        "decode_tok_s": 9.43089,
+        "prompt_tokens": 691,
+        "generated_tokens": 116
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "fallback_log": [],
+    "total_wall_time_s": 95.56,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "models_used": [
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-12T15:19:11+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "73d218b89552",
+    "passage_id": "10",
+    "grade": 6,
+    "passed": true,
+    "models": [
+      "qwen3_17b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 12.0,
+      "model_load_s": 3.521,
+      "ttft_s": 3.952,
+      "decode_tok_s": 13.4,
+      "prompt_tokens": 223,
+      "generated_tokens": 52,
+      "peak_rss_mb": 1942.8
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 3,
+      "generation_s": 83.6,
+      "model_load_s": 3.231,
+      "ttft_s": 12.334,
+      "decode_tok_s": 9.4,
+      "prompt_tokens": 691,
+      "generated_tokens": 116,
+      "peak_rss_mb": 1942.8
+    },
+    "end_to_end_s": 95.6,
+    "peak_rss_mb": 1942.8,
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "grounding_avg": 100.0,
+    "readability": {
+      "passage": {
+        "fk_grade": 4.1,
+        "words": 267,
+        "sentences": 22,
+        "avg_sentence_words": 12.1,
+        "class_level": 4
+      },
+      "summary": {
+        "fk_grade": 4.2,
+        "words": 41,
+        "sentences": 4,
+        "avg_sentence_words": 10.2,
+        "class_level": 4
+      }
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

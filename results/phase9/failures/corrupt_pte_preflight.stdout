@@ -1,0 +1,25 @@
+✓ Host: laptop (x86_64, 12 CPUs)
+✓ GLIBC: binary needs 2.38, system has 2.39
+✓ llama_main runs: /root/kalike/bin/host/llama_main
+✗ qwen3_17b model: sha256 does NOT match CHECKSUMS.txt (corrupted copy?)
+    fix: Copy this file again from the USB bundle.
+! qwen3_17b tokenizer: 10.9 MB, no entry in models/CHECKSUMS.txt
+    fix: Add it with sha256sum.
+! llama32_1b model: 1083.3 MB, no entry in models/CHECKSUMS.txt
+    fix: Add it with sha256sum.
+! llama32_1b tokenizer: 2.1 MB, no entry in models/CHECKSUMS.txt
+    fix: Add it with sha256sum.
+✓ Python packages: numpy, rapidfuzz, textstat, yaml, psutil, rich, nltk
+✓ Reading-level dictionary: CMU dictionary found (offline)
+✓ Free RAM: 8381 MB available
+! CPU temperature: cannot read (no vcgencmd or thermal zone)
+! Throttling: cannot check (no vcgencmd: not a Raspberry Pi?)
+! CPU governor: cannot read (no cpufreq on this system)
+! Network: default route via eth0
+    fix: For the demo, turn Wi-Fi off and unplug Ethernet: Kalike needs no network.
+✗ Smoke test: llama_main exited with code 1 without an error message. Most likely the model file is incomplete
+or corrupted, or does not match this runner. Fix: run `kalike preflight` to check the model checksums, and 
+copy the model again if it fails.
+    fix: See the llama_main error; rerun preflight.
+
+NOT READY: 2 problem(s), 7 warning(s).

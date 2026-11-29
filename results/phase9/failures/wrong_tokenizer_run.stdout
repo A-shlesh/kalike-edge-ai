@@ -1,0 +1,183 @@
+{
+  "lesson": {
+    "run_id": "b45f8c3abad4",
+    "passage_id": "04",
+    "grade": 9,
+    "passed": true,
+    "key_sentences": [
+      "The cell membrane is the thin outer covering of the cell.",
+      "Plant cells and animal cells are not exactly alike.",
+      "A plant cell has a rigid cell wall outside its cell membrane.",
+      "The cell wall is made of cellulose and gives the plant cell its shape.",
+      "Plant cells usually have one large central vacuole, while animal cells have small vacuoles or none at all."
+    ],
+    "summary": "The cell membrane is the thin outer covering of the cell. Plant cells and animal cells are not exactly alike. Plant cells have a rigid cell wall outside their cell membrane. Plant cells have a cellulose cell wall that gives them their shape. Plant cells usually have one large central vacuole.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "What is the smallest unit of life that can carry out all the activities of life?",
+        "answer": "cells"
+      },
+      {
+        "type": "fill_blank",
+        "q": "The cell membrane is the ____ outer covering of the cell.",
+        "answer": "thick"
+      },
+      {
+        "type": "true_false",
+        "q": "Plant cells and animal cells are not exactly alike.",
+        "answer": "True"
+      }
+    ],
+    "grounding": [
+      100.0,
+      85.7,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 5,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 113.116,
+      "stats": {
+        "model_load_s": 2.904,
+        "ttft_s": 1.929,
+        "prefill_s": 1.929,
+        "inference_s": 5.887,
+        "prefill_tok_s": 111.457,
+        "decode_tok_s": 14.9065,
+        "prompt_tokens": 215,
+        "generated_tokens": 59
+      },
+      "peak_rss_mb": 1930.6
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 6,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          85.7,
+          100.0
+        ],
+        "notes": []
+      },
+      "wall_time_s": 243.113,
+      "stats": {
+        "model_load_s": 2.445,
+        "ttft_s": 9.476,
+        "prefill_s": 9.476,
+        "inference_s": 16.028,
+        "prefill_tok_s": 72.4989,
+        "decode_tok_s": 14.3468,
+        "prompt_tokens": 687,
+        "generated_tokens": 94
+      },
+      "peak_rss_mb": 1930.6
+    },
+    "fallback_log": [
+      "summary: qwen3_17b failed after 3 attempt(s): Summary has 1 sentences; needs 2-6.; Sentence has 80 words (max 25): </think > </think > </think > </think > </think > </think > ; Sentence has words not from the passage (0% supported): </think > </think > </think > </think > </think > </think > </think > ",
+      "quiz: qwen3_17b failed after 3 attempt(s): Question 1 is not supported by the passage (grounding 46.2 < 80).; Question 2 is fill_blank but has 0 blanks; needs exactly one ____.; Question 2 is not supported by the passage (grounding 66.7 < 80).; Question 3 is not supported by the passage (grounding 56.2 < 80).; Questions 2 and 3 are near-dupl"
+    ],
+    "total_wall_time_s": 356.261,
+    "question_models": [
+      "llama32_1b",
+      "llama32_1b",
+      "llama32_1b"
+    ],
+    "models_used": [
+      "llama32_1b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T03:55:15+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "b45f8c3abad4",
+    "passage_id": "04",
+    "grade": 9,
+    "passed": true,
+    "models": [
+      "llama32_1b"
+    ],
+    "question_models": [
+      "llama32_1b",
+      "llama32_1b",
+      "llama32_1b"
+    ],
+    "quantisation": {
+      "llama32_1b": "spinquant_int4_eo8"
+    },
+    "pte_mb": {
+      "llama32_1b": 1083.3
+    },
+    "threads": 4,
+    "summary": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 5,
+      "generation_s": 113.1,
+      "model_load_s": 2.904,
+      "ttft_s": 1.929,
+      "decode_tok_s": 14.9,
+      "prompt_tokens": 215,
+      "generated_tokens": 59,
+      "peak_rss_mb": 1930.6
+    },
+    "quiz": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 6,
+      "generation_s": 243.1,
+      "model_load_s": 2.445,
+      "ttft_s": 9.476,
+      "decode_tok_s": 14.3,
+      "prompt_tokens": 687,
+      "generated_tokens": 94,
+      "peak_rss_mb": 1930.6
+    },
+    "end_to_end_s": 356.3,
+    "peak_rss_mb": 1930.6,
+    "grounding": [
+      100.0,
+      85.7,
+      100.0
+    ],
+    "grounding_avg": 95.2,
+    "readability": {
+      "passage": {
+        "fk_grade": 6.1,
+        "words": 264,
+        "sentences": 22,
+        "avg_sentence_words": 12.0,
+        "class_level": 6
+      },
+      "summary": {
+        "fk_grade": 4.6,
+        "words": 51,
+        "sentences": 5,
+        "avg_sentence_words": 10.2,
+        "class_level": 5
+      },
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

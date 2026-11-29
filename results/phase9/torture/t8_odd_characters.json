@@ -1,0 +1,188 @@
+{
+  "lesson": {
+    "run_id": "59a8231a698a",
+    "passage_id": "t8_odd_characters",
+    "grade": 6,
+    "passed": true,
+    "key_sentences": [
+      "At the weekly market, Rani\u2019s mother buys rice at \u20b952 a kilogram and dal at \u20b9110 a kilogram.",
+      "Pure water freezes at 0 \u00b0C and boils at 100 \u00b0C at sea level.",
+      "A healthy human body is usually about 37 \u00b0C.",
+      "A doctor\u2019s thermometer \u2014 the kind used to check for fever \u2014 usually shows readings from about 35 \u00b0C to 42 \u00b0C.",
+      "If a child\u2019s temperature is 38 \u00b0C or more, they have a fever, and they should rest and drink plenty of water."
+    ],
+    "summary": "Rani\u2019s mom buys rice and dal at the market. Water freezes and boils at certain temperatures. A healthy body is about 37\u00b0C. If a child is feverish, they need to rest and drink water.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "What is the freezing point of pure water?",
+        "answer": "0 \u00b0C"
+      },
+      {
+        "type": "fill_blank",
+        "q": "A doctor's thermometer \u2014 the kind used to check for fever \u2014 usually shows readings from about ____ \u00b0C to 42 \u00b0C.",
+        "answer": "35"
+      },
+      {
+        "type": "recall",
+        "q": "What is the price of rice at the market?",
+        "answer": "52 a kilogram"
+      }
+    ],
+    "grounding": [
+      100.0,
+      95.5,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 15.007,
+      "stats": {
+        "model_load_s": 3.766,
+        "ttft_s": 5.421,
+        "prefill_s": 5.421,
+        "inference_s": 10.596,
+        "prefill_tok_s": 45.748,
+        "decode_tok_s": 9.27536,
+        "prompt_tokens": 248,
+        "generated_tokens": 48
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 4,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          95.5,
+          100.0
+        ],
+        "notes": [
+          "Assembled from valid questions across 4 attempts (written by: qwen3_17b, qwen3_17b, llama32_1b)."
+        ]
+      },
+      "wall_time_s": 114.132,
+      "stats": {
+        "model_load_s": 7.048,
+        "ttft_s": 9.793,
+        "prefill_s": 9.793,
+        "inference_s": 18.677,
+        "prefill_tok_s": 61.064,
+        "decode_tok_s": 11.9316,
+        "prompt_tokens": 598,
+        "generated_tokens": 106
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "fallback_log": [
+      "quiz: qwen3_17b failed after 3 attempt(s): Question 2 is fill_blank but has 0 blanks; needs exactly one ____.; Questions 1 and 2 are near-duplicates.; Questions 1 and 3 are near-duplicates."
+    ],
+    "total_wall_time_s": 129.164,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "models_used": [
+      "qwen3_17b",
+      "llama32_1b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T03:07:43+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "59a8231a698a",
+    "passage_id": "t8_odd_characters",
+    "grade": 6,
+    "passed": true,
+    "models": [
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w",
+      "llama32_1b": "spinquant_int4_eo8"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4,
+      "llama32_1b": 1083.3
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 15.0,
+      "model_load_s": 3.766,
+      "ttft_s": 5.421,
+      "decode_tok_s": 9.3,
+      "prompt_tokens": 248,
+      "generated_tokens": 48,
+      "peak_rss_mb": 1942.9
+    },
+    "quiz": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 4,
+      "generation_s": 114.1,
+      "model_load_s": 7.048,
+      "ttft_s": 9.793,
+      "decode_tok_s": 11.9,
+      "prompt_tokens": 598,
+      "generated_tokens": 106,
+      "peak_rss_mb": 1942.9
+    },
+    "end_to_end_s": 129.2,
+    "peak_rss_mb": 1942.9,
+    "grounding": [
+      100.0,
+      95.5,
+      100.0
+    ],
+    "grounding_avg": 98.5,
+    "readability": {
+      "passage": {
+        "fk_grade": 6.2,
+        "words": 188,
+        "sentences": 13,
+        "avg_sentence_words": 14.5,
+        "class_level": 6
+      },
+      "summary": {
+        "fk_grade": 4.0,
+        "words": 34,
+        "sentences": 4,
+        "avg_sentence_words": 8.5,
+        "class_level": 4
+      },
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

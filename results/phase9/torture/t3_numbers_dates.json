@@ -1,0 +1,182 @@
+{
+  "lesson": {
+    "run_id": "b0e0caeae252",
+    "passage_id": "t3_numbers_dates",
+    "grade": 8,
+    "passed": true,
+    "key_sentences": [
+      "In 1857, soldiers and ordinary people rose up against the rule of the British East India Company in many parts of north and central India.",
+      "The British put down the revolt, and in 1858 the British Crown took over the government of India.",
+      "Many Indians protested, and people stopped buying British goods.",
+      "In 1920, Mahatma Gandhi started the Non-Cooperation Movement, asking people not to work with the British government.",
+      "On 8 August 1942, the Quit India Movement was launched, demanding that the British leave India at once."
+    ],
+    "summary": "In 1857, people in India stopped following the British. The British took over the government. In 1920, Gandhi asked people not to work with the British. In 1942, people demanded the British leave India.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "When was India declared independent?",
+        "answer": "15 August 1947"
+      },
+      {
+        "type": "true_false",
+        "q": "The British divided the province of Bengal into two parts. Many Indians protested, and people stopped buying British goods.",
+        "answer": "True"
+      },
+      {
+        "type": "recall",
+        "q": "When was the Quit India Movement launched?",
+        "answer": "On 12 March 1930"
+      }
+    ],
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 12.852,
+      "stats": {
+        "model_load_s": 3.965,
+        "ttft_s": 3.561,
+        "prefill_s": 3.561,
+        "inference_s": 7.481,
+        "prefill_tok_s": 69.0817,
+        "decode_tok_s": 13.5204,
+        "prompt_tokens": 246,
+        "generated_tokens": 53
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 2,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "notes": [
+          "Assembled from valid questions across 2 attempts (written by: qwen3_17b, qwen3_17b, qwen3_17b)."
+        ]
+      },
+      "wall_time_s": 57.051,
+      "stats": {
+        "model_load_s": 3.233,
+        "ttft_s": 12.282,
+        "prefill_s": 12.282,
+        "inference_s": 24.307,
+        "prefill_tok_s": 54.8771,
+        "decode_tok_s": 10.395,
+        "prompt_tokens": 674,
+        "generated_tokens": 125
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "fallback_log": [],
+    "total_wall_time_s": 69.909,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "models_used": [
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T02:59:13+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "b0e0caeae252",
+    "passage_id": "t3_numbers_dates",
+    "grade": 8,
+    "passed": true,
+    "models": [
+      "qwen3_17b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 12.9,
+      "model_load_s": 3.965,
+      "ttft_s": 3.561,
+      "decode_tok_s": 13.5,
+      "prompt_tokens": 246,
+      "generated_tokens": 53,
+      "peak_rss_mb": 1942.8
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 2,
+      "generation_s": 57.1,
+      "model_load_s": 3.233,
+      "ttft_s": 12.282,
+      "decode_tok_s": 10.4,
+      "prompt_tokens": 674,
+      "generated_tokens": 125,
+      "peak_rss_mb": 1942.8
+    },
+    "end_to_end_s": 69.9,
+    "peak_rss_mb": 1942.8,
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "grounding_avg": 100.0,
+    "readability": {
+      "passage": {
+        "fk_grade": 8.1,
+        "words": 211,
+        "sentences": 15,
+        "avg_sentence_words": 14.1,
+        "class_level": 8
+      },
+      "summary": {
+        "fk_grade": 6.1,
+        "words": 34,
+        "sentences": 4,
+        "avg_sentence_words": 8.5,
+        "class_level": 6
+      },
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

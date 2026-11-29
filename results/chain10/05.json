@@ -1,0 +1,187 @@
+{
+  "lesson": {
+    "run_id": "c0d43c99e863",
+    "passage_id": "05",
+    "grade": 6,
+    "passed": true,
+    "key_sentences": [
+      "About 4,500 years ago, some of the world's first cities grew up in the north-western part of the Indian subcontinent.",
+      "It is named after Harappa, the first of its cities to be discovered.",
+      "Harappan cities were carefully planned.",
+      "Houses were built of baked bricks, and the bricks were of the same size in different cities.",
+      "Around 3,900 years ago, many Harappan cities were slowly abandoned."
+    ],
+    "summary": "About 4,500 years ago, some cities grew in the north-west of India. Harappan cities were planned and had the same bricks. Many cities were abandoned around 3,900 years ago.",
+    "questions": [
+      {
+        "type": "true_false",
+        "q": "The Harappans had a script, but nobody has been able to read it yet.",
+        "answer": "True"
+      },
+      {
+        "type": "true_false",
+        "q": "The Harappans were skilled craftspeople and traders.",
+        "answer": "True"
+      },
+      {
+        "type": "fill_blank",
+        "q": "The Harappan Civilisation is also called the ____.",
+        "answer": "Indus Valley"
+      }
+    ],
+    "grounding": [
+      100.0,
+      100.0,
+      80.6
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 12.018,
+      "stats": {
+        "model_load_s": 3.757,
+        "ttft_s": 3.744,
+        "prefill_s": 3.744,
+        "inference_s": 7.635,
+        "prefill_tok_s": 58.7607,
+        "decode_tok_s": 12.3362,
+        "prompt_tokens": 220,
+        "generated_tokens": 48
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 4,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          100.0,
+          80.6
+        ],
+        "notes": [
+          "Assembled from valid questions across 4 attempts (written by: qwen3_17b, qwen3_17b, llama32_1b)."
+        ]
+      },
+      "wall_time_s": 113.785,
+      "stats": {
+        "model_load_s": 6.226,
+        "ttft_s": 10.976,
+        "prefill_s": 10.976,
+        "inference_s": 18.556,
+        "prefill_tok_s": 63.6844,
+        "decode_tok_s": 13.4565,
+        "prompt_tokens": 699,
+        "generated_tokens": 102
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "fallback_log": [
+      "quiz: qwen3_17b failed after 3 attempt(s): Question 1 answer has 13 words (max 12).; Question 2 is not supported by the passage (grounding 35.3 < 80)."
+    ],
+    "total_wall_time_s": 125.812,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "models_used": [
+      "qwen3_17b",
+      "llama32_1b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-12T15:09:11+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "c0d43c99e863",
+    "passage_id": "05",
+    "grade": 6,
+    "passed": true,
+    "models": [
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w",
+      "llama32_1b": "spinquant_int4_eo8"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4,
+      "llama32_1b": 1083.3
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 12.0,
+      "model_load_s": 3.757,
+      "ttft_s": 3.744,
+      "decode_tok_s": 12.3,
+      "prompt_tokens": 220,
+      "generated_tokens": 48,
+      "peak_rss_mb": 1942.9
+    },
+    "quiz": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 4,
+      "generation_s": 113.8,
+      "model_load_s": 6.226,
+      "ttft_s": 10.976,
+      "decode_tok_s": 13.5,
+      "prompt_tokens": 699,
+      "generated_tokens": 102,
+      "peak_rss_mb": 1942.8
+    },
+    "end_to_end_s": 125.8,
+    "peak_rss_mb": 1942.9,
+    "grounding": [
+      100.0,
+      100.0,
+      80.6
+    ],
+    "grounding_avg": 93.5,
+    "readability": {
+      "passage": {
+        "fk_grade": 6.2,
+        "words": 269,
+        "sentences": 23,
+        "avg_sentence_words": 11.7,
+        "class_level": 6
+      },
+      "summary": {
+        "fk_grade": 5.7,
+        "words": 29,
+        "sentences": 3,
+        "avg_sentence_words": 9.7,
+        "class_level": 6
+      }
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "lesson": {
+    "run_id": "eb2d237d648d",
+    "passage_id": "04",
+    "grade": 9,
+    "passed": false,
+    "key_sentences": [
+      "The cell membrane is the thin outer covering of the cell.",
+      "Plant cells and animal cells are not exactly alike.",
+      "A plant cell has a rigid cell wall outside its cell membrane.",
+      "The cell wall is made of cellulose and gives the plant cell its shape.",
+      "Plant cells usually have one large central vacuole, while animal cells have small vacuoles or none at all."
+    ],
+    "summary": "The cell membrane is the outer covering of the cell. Plant cells and animal cells are similar but different. Plant cells have a rigid cell wall. The cell wall is made of cellulose and gives shape to the cell. Plant cells usually have one large central vacuole.",
+    "questions": [],
+    "grounding": [],
+    "summary_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 3,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 20.0,
+      "stats": {
+        "model_load_s": 1.074,
+        "ttft_s": 3.343,
+        "prefill_s": 3.343,
+        "inference_s": 6.976,
+        "prefill_tok_s": 64.3135,
+        "decode_tok_s": 15.139,
+        "prompt_tokens": 215,
+        "generated_tokens": 55
+      },
+      "peak_rss_mb": 1631.6
+    },
+    "quiz_step": {
+      "passed": false,
+      "model": "qwen3_17b",
+      "attempts": 4,
+      "report": {
+        "passed": false,
+        "issues": [
+          "Runner failed: llama_main exited with code 1 without an error message. Most likely the model file is incomplete or corrupted, or does not match this runner. Fix: run `kalike preflight` to check the model checksums, and copy the model again if it fails."
+        ],
+        "codes": [
+          "runner"
+        ],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 66.778,
+      "stats": {},
+      "peak_rss_mb": 1631.7
+    },
+    "fallback_log": [
+      "summary: qwen3_17b failed after 1 attempt(s): Runner failed: llama_main exited with code 1 without an error message. Most likely the model file is incomplete or corrupted, or does not match this runner. Fix: run `kalike preflight` to check the model checksums, and copy the model again if it fails.",
+      "quiz: qwen3_17b failed after 1 attempt(s): Runner failed: llama_main exited with code 1 without an error message. Most likely the model file is incomplete or corrupted, or does not match this runner. Fix: run `kalike preflight` to check the model checksums, and copy the model again if it fails.",
+      "quiz: llama32_1b failed after 3 attempt(s): Question 3 has 1 words; needs 3-35.; Question 3 is not supported by the passage (grounding 75.0 < 80)."
+    ],
+    "total_wall_time_s": 86.789,
+    "question_models": [],
+    "models_used": [
+      "llama32_1b",
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T03:56:45+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "eb2d237d648d",
+    "passage_id": "04",
+    "grade": 9,
+    "passed": false,
+    "models": [
+      "llama32_1b",
+      "qwen3_17b"
+    ],
+    "question_models": [],
+    "quantisation": {
+      "llama32_1b": "spinquant_int4_eo8",
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "llama32_1b": 1083.3,
+      "qwen3_17b": 20.0
+    },
+    "threads": 4,
+    "summary": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 3,
+      "generation_s": 20.0,
+      "model_load_s": 1.074,
+      "ttft_s": 3.343,
+      "decode_tok_s": 15.1,
+      "prompt_tokens": 215,
+      "generated_tokens": 55,
+      "peak_rss_mb": 1631.6
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": false,
+      "attempts": 4,
+      "generation_s": 66.8,
+      "model_load_s": null,
+      "ttft_s": null,
+      "decode_tok_s": null,
+      "prompt_tokens": null,
+      "generated_tokens": null,
+      "peak_rss_mb": 1631.7
+    },
+    "end_to_end_s": 86.8,
+    "peak_rss_mb": 1631.7,
+    "grounding": [],
+    "grounding_avg": null,
+    "readability": {
+      "passage": {
+        "fk_grade": 6.1,
+        "words": 264,
+        "sentences": 22,
+        "avg_sentence_words": 12.0,
+        "class_level": 6
+      },
+      "summary": {
+        "fk_grade": 4.4,
+        "words": 47,
+        "sentences": 5,
+        "avg_sentence_words": 9.4,
+        "class_level": 4
+      },
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

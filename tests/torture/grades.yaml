@@ -1,0 +1,9 @@
+# Class for each torture passage (used by kalike bench --passages tests/torture)
+t1_very_short.txt: 6
+t2_very_long.txt: 7
+t3_numbers_dates.txt: 8
+t4_bulleted_list.txt: 5
+t5_poem_like.txt: 5
+t6_proper_nouns.txt: 7
+t7_table_as_text.txt: 6
+t8_odd_characters.txt: 6

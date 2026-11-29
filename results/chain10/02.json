@@ -1,0 +1,181 @@
+{
+  "lesson": {
+    "run_id": "09aadd7a83f6",
+    "passage_id": "02",
+    "grade": 5,
+    "passed": true,
+    "key_sentences": [
+      "This never-ending journey is called the water cycle.",
+      "Some of this water turns into water vapour, an invisible gas, and rises into the air.",
+      "The cool vapour turns back into tiny drops of water.",
+      "Water that falls from the clouds is called precipitation.",
+      "This water collects under the ground and is called groundwater."
+    ],
+    "summary": "The water cycle is a never-ending journey. Some water becomes vapor and rises into the air. The cool vapor turns into tiny water droplets. Water that falls from the clouds is called precipitation. This water collects under the ground and is called groundwater.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "What is the water cycle?",
+        "answer": "This never-ending journey is called the water cycle."
+      },
+      {
+        "type": "true_false",
+        "q": "The water on Earth is always moving.",
+        "answer": "True"
+      },
+      {
+        "type": "recall",
+        "q": "What is the name for the never-ending journey of water on Earth?",
+        "answer": "the water cycle"
+      }
+    ],
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 12.031,
+      "stats": {
+        "model_load_s": 4.317,
+        "ttft_s": 3.242,
+        "prefill_s": 3.242,
+        "inference_s": 6.926,
+        "prefill_tok_s": 58.2973,
+        "decode_tok_s": 13.5722,
+        "prompt_tokens": 189,
+        "generated_tokens": 50
+      },
+      "peak_rss_mb": 1942.7
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 2,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "notes": [
+          "Assembled from valid questions across 2 attempts (written by: qwen3_17b, qwen3_17b, qwen3_17b)."
+        ]
+      },
+      "wall_time_s": 60.675,
+      "stats": {
+        "model_load_s": 3.505,
+        "ttft_s": 11.582,
+        "prefill_s": 11.582,
+        "inference_s": 22.273,
+        "prefill_tok_s": 56.4669,
+        "decode_tok_s": 9.54074,
+        "prompt_tokens": 654,
+        "generated_tokens": 102
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "fallback_log": [],
+    "total_wall_time_s": 72.714,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "models_used": [
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-12T15:05:44+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "09aadd7a83f6",
+    "passage_id": "02",
+    "grade": 5,
+    "passed": true,
+    "models": [
+      "qwen3_17b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 12.0,
+      "model_load_s": 4.317,
+      "ttft_s": 3.242,
+      "decode_tok_s": 13.6,
+      "prompt_tokens": 189,
+      "generated_tokens": 50,
+      "peak_rss_mb": 1942.7
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 2,
+      "generation_s": 60.7,
+      "model_load_s": 3.505,
+      "ttft_s": 11.582,
+      "decode_tok_s": 9.5,
+      "prompt_tokens": 654,
+      "generated_tokens": 102,
+      "peak_rss_mb": 1942.8
+    },
+    "end_to_end_s": 72.7,
+    "peak_rss_mb": 1942.8,
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "grounding_avg": 100.0,
+    "readability": {
+      "passage": {
+        "fk_grade": 4.6,
+        "words": 247,
+        "sentences": 23,
+        "avg_sentence_words": 10.7,
+        "class_level": 5
+      },
+      "summary": {
+        "fk_grade": 6.4,
+        "words": 43,
+        "sentences": 5,
+        "avg_sentence_words": 8.6,
+        "class_level": 6
+      }
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

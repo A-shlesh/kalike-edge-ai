@@ -1,0 +1,133 @@
+{
+  "lesson": {
+    "run_id": "489232a3e941",
+    "passage_id": "04",
+    "grade": 9,
+    "passed": false,
+    "key_sentences": [
+      "The cell membrane is the thin outer covering of the cell.",
+      "Plant cells and animal cells are not exactly alike.",
+      "A plant cell has a rigid cell wall outside its cell membrane.",
+      "The cell wall is made of cellulose and gives the plant cell its shape.",
+      "Plant cells usually have one large central vacuole, while animal cells have small vacuoles or none at all."
+    ],
+    "summary": "",
+    "questions": [],
+    "grounding": [],
+    "summary_step": {
+      "passed": false,
+      "model": "qwen3_17b",
+      "attempts": 2,
+      "report": {
+        "passed": false,
+        "issues": [
+          "Runner failed: llama_main timed out after 1 s and was stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens."
+        ],
+        "codes": [
+          "runner"
+        ],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 2.157,
+      "stats": {},
+      "peak_rss_mb": 998.6
+    },
+    "quiz_step": {
+      "passed": false,
+      "model": "qwen3_17b",
+      "attempts": 2,
+      "report": {
+        "passed": false,
+        "issues": [
+          "Runner failed: llama_main timed out after 1 s and was stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens."
+        ],
+        "codes": [
+          "runner"
+        ],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 2.143,
+      "stats": {},
+      "peak_rss_mb": 1019.2
+    },
+    "fallback_log": [
+      "summary: qwen3_17b failed after 1 attempt(s): Runner failed: llama_main timed out after 1 s and was stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens.",
+      "summary: llama32_1b failed after 1 attempt(s): Runner failed: llama_main timed out after 1 s and was stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens.",
+      "quiz: qwen3_17b failed after 1 attempt(s): Runner failed: llama_main timed out after 1 s and was stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens.",
+      "quiz: llama32_1b failed after 1 attempt(s): Runner failed: llama_main timed out after 1 s and was stopped. Fix: raise generation.timeout_s in config.yaml, or lower max_new_tokens."
+    ],
+    "total_wall_time_s": 4.303,
+    "question_models": [],
+    "models_used": [
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T03:56:52+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "489232a3e941",
+    "passage_id": "04",
+    "grade": 9,
+    "passed": false,
+    "models": [
+      "qwen3_17b"
+    ],
+    "question_models": [],
+    "quantisation": {
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": false,
+      "attempts": 2,
+      "generation_s": 2.2,
+      "model_load_s": null,
+      "ttft_s": null,
+      "decode_tok_s": null,
+      "prompt_tokens": null,
+      "generated_tokens": null,
+      "peak_rss_mb": 998.6
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": false,
+      "attempts": 2,
+      "generation_s": 2.1,
+      "model_load_s": null,
+      "ttft_s": null,
+      "decode_tok_s": null,
+      "prompt_tokens": null,
+      "generated_tokens": null,
+      "peak_rss_mb": 1019.2
+    },
+    "end_to_end_s": 4.3,
+    "peak_rss_mb": 1019.2,
+    "grounding": [],
+    "grounding_avg": null,
+    "readability": {
+      "passage": {
+        "fk_grade": 6.1,
+        "words": 264,
+        "sentences": 22,
+        "avg_sentence_words": 12.0,
+        "class_level": 6
+      },
+      "summary": null,
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

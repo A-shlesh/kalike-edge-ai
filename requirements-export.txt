@@ -1,0 +1,13 @@
+# Export-time (laptop) dependencies. Source: executorch v1.6.0 docs/source/getting-started.md
+# Install with:
+#   pip install -r requirements-export.txt --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+executorch==1.6.0
+torch==2.15.0
+torchao==0.18.0
+pytorch-tokenizers==1.6.0
+# Export-only extras from examples/models/llama/install_requirements.sh (v1.6.0); eval/profiling tools omitted
+safetensors==0.8.0
+sentencepiece==0.2.3
+tiktoken==0.14.0
+tokenizers==0.23.3
+blobfile==3.3.0

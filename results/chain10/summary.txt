@@ -1,0 +1,10 @@
+01 PASS | sum att 1 quiz att 1 | question models ['qwen3_17b', 'qwen3_17b', 'qwen3_17b'] | e2e 37.4 s | run 0033ccec2b59
+02 PASS | sum att 1 quiz att 2 | question models ['qwen3_17b', 'qwen3_17b', 'qwen3_17b'] | e2e 72.7 s | run 09aadd7a83f6
+03 PASS | sum att 1 quiz att 1 | question models ['qwen3_17b', 'qwen3_17b', 'qwen3_17b'] | e2e 36.1 s | run e8e20da1abba
+04 PASS | sum att 1 quiz att 1 | question models ['qwen3_17b', 'qwen3_17b', 'qwen3_17b'] | e2e 36.6 s | run b5b0b8aabfcb
+05 PASS | sum att 1 quiz att 4 | question models ['qwen3_17b', 'qwen3_17b', 'llama32_1b'] | e2e 125.8 s | run c0d43c99e863
+06 PASS | sum att 1 quiz att 4 | question models ['qwen3_17b', 'qwen3_17b', 'llama32_1b'] | e2e 115.6 s | run acce953345b8
+07 PASS | sum att 1 quiz att 4 | question models ['qwen3_17b', 'qwen3_17b', 'llama32_1b'] | e2e 117.7 s | run ea81c35d6b07
+08 PASS | sum att 1 quiz att 3 | question models ['qwen3_17b', 'qwen3_17b', 'qwen3_17b'] | e2e 101.4 s | run 7707ffd212b1
+09 PASS | sum att 2 quiz att 4 | question models ['qwen3_17b', 'qwen3_17b', 'llama32_1b'] | e2e 156.6 s | run c742ab6d13c3
+10 PASS | sum att 1 quiz att 3 | question models ['qwen3_17b', 'qwen3_17b', 'qwen3_17b'] | e2e 95.6 s | run 73d218b89552

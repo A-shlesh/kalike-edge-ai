@@ -1,0 +1,180 @@
+{
+  "lesson": {
+    "run_id": "2caa182a82d5",
+    "passage_id": "t6_proper_nouns",
+    "grade": 7,
+    "passed": true,
+    "key_sentences": [
+      "Karnataka is a state in the south-west of India.",
+      "It was formed on 1 November 1956 as the State of Mysore, and it was renamed Karnataka in 1973.",
+      "Several large rivers flow through Karnataka.",
+      "The Krishna and the Tungabhadra flow through the northern part of the state.",
+      "Karnataka also has a rich history."
+    ],
+    "summary": "Karnataka is a state in the south-west of India. It was formed in 1956 as Mysore, and was renamed Karnataka in 1973. The state has big rivers like Krishna and Tungabhadra. It has a rich history.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "When was Karnataka formed?",
+        "answer": "on 1 November 1956"
+      },
+      {
+        "type": "fill_blank",
+        "q": "The Kaveri rises at Talakaveri in Kodagu and flows east towards ____.",
+        "answer": "Tamil Nadu"
+      },
+      {
+        "type": "true_false",
+        "q": "Karnataka has a long coastline along the Arabian Sea.",
+        "answer": "True"
+      }
+    ],
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 11.874,
+      "stats": {
+        "model_load_s": 3.471,
+        "ttft_s": 3.764,
+        "prefill_s": 3.764,
+        "inference_s": 7.778,
+        "prefill_tok_s": 54.4633,
+        "decode_tok_s": 14.4494,
+        "prompt_tokens": 205,
+        "generated_tokens": 58
+      },
+      "peak_rss_mb": 1942.7
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "notes": []
+      },
+      "wall_time_s": 25.21,
+      "stats": {
+        "model_load_s": 3.355,
+        "ttft_s": 11.678,
+        "prefill_s": 11.678,
+        "inference_s": 20.883,
+        "prefill_tok_s": 56.7734,
+        "decode_tok_s": 10.8637,
+        "prompt_tokens": 663,
+        "generated_tokens": 100
+      },
+      "peak_rss_mb": 1942.7
+    },
+    "fallback_log": [],
+    "total_wall_time_s": 37.089,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "models_used": [
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T03:03:11+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "2caa182a82d5",
+    "passage_id": "t6_proper_nouns",
+    "grade": 7,
+    "passed": true,
+    "models": [
+      "qwen3_17b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 11.9,
+      "model_load_s": 3.471,
+      "ttft_s": 3.764,
+      "decode_tok_s": 14.4,
+      "prompt_tokens": 205,
+      "generated_tokens": 58,
+      "peak_rss_mb": 1942.7
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 25.2,
+      "model_load_s": 3.355,
+      "ttft_s": 11.678,
+      "decode_tok_s": 10.9,
+      "prompt_tokens": 663,
+      "generated_tokens": 100,
+      "peak_rss_mb": 1942.7
+    },
+    "end_to_end_s": 37.1,
+    "peak_rss_mb": 1942.7,
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "grounding_avg": 100.0,
+    "readability": {
+      "passage": {
+        "fk_grade": 7.2,
+        "words": 208,
+        "sentences": 15,
+        "avg_sentence_words": 13.9,
+        "class_level": 7
+      },
+      "summary": {
+        "fk_grade": 4.0,
+        "words": 36,
+        "sentences": 4,
+        "avg_sentence_words": 9.0,
+        "class_level": 4
+      },
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": true
+  }
+}

@@ -1,0 +1,15 @@
+== 08 (Class 5) — PASSED, 45.4 s, models: llama32_1b
+
+SUMMARY (llama32_1b, attempts 1):
+Meena was asked to read a book by a man named Mr Joseph. He asked her to read the next line slowly. She read it slowly, word by word. Meena waited for Tuesdays and Fridays. She drew a picture of a trolley with a turtle on it.
+
+QUIZ (attempts 2):
+  1. [recall] How long had Meena been in the hospital?
+     answer: three weeks   (grounding 100.0, by llama32_1b)
+  2. [fill_blank] Every morning Meena looked out of the window at the ____ tree.
+     answer: neem   (grounding 93.9, by llama32_1b)
+  3. [true_false] Mr Joseph had been a school teacher for thirty years.
+     answer: True   (grounding 92.3, by llama32_1b)
+
+quiz notes: Assembled from valid questions across 2 attempts (written by: llama32_1b, llama32_1b, llama32_1b).
+exit=0

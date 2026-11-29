@@ -1,0 +1,25 @@
+✓ Host: laptop (x86_64, 12 CPUs)
+✓ GLIBC: binary needs 2.38, system has 2.39
+✓ llama_main runs: /root/kalike/bin/host/llama_main
+✗ qwen3_17b model: missing: /root/kalike/tests/torture/sim_tmp/missing_model/models/does_not_exist.pte
+    fix: Copy models/ from the bundle (see RUN_ON_PI.md).
+! qwen3_17b tokenizer: 10.9 MB, no entry in models/CHECKSUMS.txt
+    fix: Add it with sha256sum.
+! llama32_1b model: 1083.3 MB, no entry in models/CHECKSUMS.txt
+    fix: Add it with sha256sum.
+! llama32_1b tokenizer: 2.1 MB, no entry in models/CHECKSUMS.txt
+    fix: Add it with sha256sum.
+✓ Python packages: numpy, rapidfuzz, textstat, yaml, psutil, rich, nltk
+✓ Reading-level dictionary: CMU dictionary found (offline)
+✓ Free RAM: 8392 MB available
+! CPU temperature: cannot read (no vcgencmd or thermal zone)
+! Throttling: cannot check (no vcgencmd: not a Raspberry Pi?)
+! CPU governor: cannot read (no cpufreq on this system)
+! Network: default route via eth0
+    fix: For the demo, turn Wi-Fi off and unplug Ethernet: Kalike needs no network.
+✗ Smoke test: model file for 'qwen3_17b' not found: 
+/root/kalike/tests/torture/sim_tmp/missing_model/models/does_not_exist.pte. Fix: export or download it (see 
+docs/PHASE1_NO
+    fix: Fix the model/binary lines above first.
+
+NOT READY: 2 problem(s), 7 warning(s).

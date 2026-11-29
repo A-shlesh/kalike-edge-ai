@@ -1,0 +1,187 @@
+{
+  "lesson": {
+    "run_id": "c742ab6d13c3",
+    "passage_id": "09",
+    "grade": 8,
+    "passed": true,
+    "key_sentences": [
+      "At that time, very few girls in India dreamed of flying, but Kalpana was determined.",
+      "Three years later, in November 1997, she flew into space on the space shuttle Columbia.",
+      "The first Indian in space was Rakesh Sharma, who flew in 1984.",
+      "On her first mission, Kalpana spent more than two weeks in space and travelled millions of kilometres around the Earth.",
+      "In January 2003, she went to space again on Columbia with six other astronauts."
+    ],
+    "summary": "Kalpana was a girl in India who wanted to fly. She flew in space in 1997. She was the first Indian in space. She spent a long time in space and traveled a lot. She flew again in 2003.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "When was Kalpana Chawla born?",
+        "answer": "17 March 1962"
+      },
+      {
+        "type": "true_false",
+        "q": "Kalpana Chawla is remembered as a hero in India and around the world.",
+        "answer": "True"
+      },
+      {
+        "type": "recall",
+        "q": "What was Kalpana Chawla's birthplace?",
+        "answer": "Karnal"
+      }
+    ],
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 2,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 25.181,
+      "stats": {
+        "model_load_s": 3.317,
+        "ttft_s": 4.43,
+        "prefill_s": 4.43,
+        "inference_s": 8.708,
+        "prefill_tok_s": 56.2077,
+        "decode_tok_s": 12.6227,
+        "prompt_tokens": 249,
+        "generated_tokens": 54
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 4,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "notes": [
+          "Assembled from valid questions across 4 attempts (written by: qwen3_17b, qwen3_17b, llama32_1b)."
+        ]
+      },
+      "wall_time_s": 131.447,
+      "stats": {
+        "model_load_s": 2.218,
+        "ttft_s": 10.214,
+        "prefill_s": 10.214,
+        "inference_s": 17.664,
+        "prefill_tok_s": 66.9669,
+        "decode_tok_s": 14.3624,
+        "prompt_tokens": 684,
+        "generated_tokens": 107
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "fallback_log": [
+      "quiz: qwen3_17b failed after 3 attempt(s): Question 2 has 58 words; needs 3-35.; Question 2 is fill_blank but has 0 blanks; needs exactly one ____."
+    ],
+    "total_wall_time_s": 156.637,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "models_used": [
+      "qwen3_17b",
+      "llama32_1b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-12T15:17:33+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "c742ab6d13c3",
+    "passage_id": "09",
+    "grade": 8,
+    "passed": true,
+    "models": [
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w",
+      "llama32_1b": "spinquant_int4_eo8"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4,
+      "llama32_1b": 1083.3
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 2,
+      "generation_s": 25.2,
+      "model_load_s": 3.317,
+      "ttft_s": 4.43,
+      "decode_tok_s": 12.6,
+      "prompt_tokens": 249,
+      "generated_tokens": 54,
+      "peak_rss_mb": 1942.8
+    },
+    "quiz": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 4,
+      "generation_s": 131.4,
+      "model_load_s": 2.218,
+      "ttft_s": 10.214,
+      "decode_tok_s": 14.4,
+      "prompt_tokens": 684,
+      "generated_tokens": 107,
+      "peak_rss_mb": 1942.9
+    },
+    "end_to_end_s": 156.6,
+    "peak_rss_mb": 1942.9,
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "grounding_avg": 100.0,
+    "readability": {
+      "passage": {
+        "fk_grade": 7.1,
+        "words": 263,
+        "sentences": 20,
+        "avg_sentence_words": 13.2,
+        "class_level": 7
+      },
+      "summary": {
+        "fk_grade": 1.4,
+        "words": 39,
+        "sentences": 5,
+        "avg_sentence_words": 7.8,
+        "class_level": 1
+      }
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

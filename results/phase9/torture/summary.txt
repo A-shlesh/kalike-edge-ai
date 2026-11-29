@@ -1,0 +1,8 @@
+t1_very_short          exit=0 VALID   summary att 1, quiz att 1, models ['qwen3_17b'], fallback no, crash no, 93.7 s, run a1169bd99680
+t2_very_long           exit=0 VALID   summary att 1, quiz att 2, models ['qwen3_17b'], fallback no, crash no, 86.5 s, run cdb413e278b1
+t3_numbers_dates       exit=0 VALID   summary att 1, quiz att 2, models ['qwen3_17b'], fallback no, crash no, 69.9 s, run b0e0caeae252
+t4_bulleted_list       exit=0 VALID   summary att 1, quiz att 4, models ['qwen3_17b', 'llama32_1b'], fallback yes, crash no, 127.3 s, run bd8f06baef77
+t5_poem_like           exit=0 VALID   summary att 2, quiz att 2, models ['qwen3_17b'], fallback no, crash no, 68.4 s, run 369c29a89371
+t6_proper_nouns        exit=0 VALID   summary att 1, quiz att 1, models ['qwen3_17b'], fallback no, crash no, 37.1 s, run 2caa182a82d5
+t7_table_as_text       exit=0 VALID   summary att 5, quiz att 2, models ['llama32_1b', 'qwen3_17b'], fallback yes, crash no, 137.9 s, run a0d4e731ea05
+t8_odd_characters      exit=0 VALID   summary att 1, quiz att 4, models ['qwen3_17b', 'llama32_1b'], fallback yes, crash no, 129.2 s, run 59a8231a698a

@@ -1,0 +1,179 @@
+{
+  "lesson": {
+    "run_id": "0033ccec2b59",
+    "passage_id": "01",
+    "grade": 6,
+    "passed": true,
+    "key_sentences": [
+      "Green plants make their own food.",
+      "Plants also need water and carbon dioxide.",
+      "Carbon dioxide from the air enters the leaves through tiny pores called stomata.",
+      "Using the energy of sunlight, the leaf joins carbon dioxide and water to make a simple sugar called glucose.",
+      "Plants are called producers because they make food."
+    ],
+    "summary": "Green plants make their own food using sunlight. They need water and carbon dioxide. Plants use sunlight, water, and carbon dioxide to make sugar.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "What is the process by which green plants make their own food called?",
+        "answer": "photosynthesis"
+      },
+      {
+        "type": "fill_blank",
+        "q": "Photosynthesis takes place mainly in the ____.",
+        "answer": "leaves"
+      },
+      {
+        "type": "true_false",
+        "q": "Plants use some of the glucose at once for energy.",
+        "answer": "True"
+      }
+    ],
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 9.92,
+      "stats": {
+        "model_load_s": 3.721,
+        "ttft_s": 3.535,
+        "prefill_s": 3.535,
+        "inference_s": 5.585,
+        "prefill_tok_s": 53.1825,
+        "decode_tok_s": 14.1463,
+        "prompt_tokens": 188,
+        "generated_tokens": 29
+      },
+      "peak_rss_mb": 1942.7
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "notes": []
+      },
+      "wall_time_s": 27.431,
+      "stats": {
+        "model_load_s": 3.291,
+        "ttft_s": 12.08,
+        "prefill_s": 12.08,
+        "inference_s": 23.494,
+        "prefill_tok_s": 52.8974,
+        "decode_tok_s": 7.97267,
+        "prompt_tokens": 639,
+        "generated_tokens": 91
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "fallback_log": [],
+    "total_wall_time_s": 37.356,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "models_used": [
+      "qwen3_17b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-12T15:04:28+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "0033ccec2b59",
+    "passage_id": "01",
+    "grade": 6,
+    "passed": true,
+    "models": [
+      "qwen3_17b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "qwen3_17b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 9.9,
+      "model_load_s": 3.721,
+      "ttft_s": 3.535,
+      "decode_tok_s": 14.1,
+      "prompt_tokens": 188,
+      "generated_tokens": 29,
+      "peak_rss_mb": 1942.7
+    },
+    "quiz": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 27.4,
+      "model_load_s": 3.291,
+      "ttft_s": 12.08,
+      "decode_tok_s": 8.0,
+      "prompt_tokens": 639,
+      "generated_tokens": 91,
+      "peak_rss_mb": 1942.8
+    },
+    "end_to_end_s": 37.4,
+    "peak_rss_mb": 1942.8,
+    "grounding": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "grounding_avg": 100.0,
+    "readability": {
+      "passage": {
+        "fk_grade": 6.1,
+        "words": 234,
+        "sentences": 22,
+        "avg_sentence_words": 10.6,
+        "class_level": 6
+      },
+      "summary": {
+        "fk_grade": 5.2,
+        "words": 24,
+        "sentences": 3,
+        "avg_sentence_words": 8.0,
+        "class_level": 5
+      }
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": true
+  }
+}

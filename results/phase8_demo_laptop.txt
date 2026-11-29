@@ -1,0 +1,66 @@
+[H[2J[3JKalike: offline summary + quiz   (02:37, data/passages/04.txt, Class 9)
+
+✓ Host: laptop (x86_64, 12 CPUs)
+✓ GLIBC: binary needs 2.38, system has 2.39
+✓ llama_main runs: /root/kalike/bin/host/llama_main
+✓ qwen3_17b model: present, 1148.4 MB (checksum skipped: --fast)
+✓ qwen3_17b tokenizer: present, 10.9 MB (checksum skipped: --fast)
+✓ llama32_1b model: present, 1083.3 MB (checksum skipped: --fast)
+✓ llama32_1b tokenizer: present, 2.1 MB (checksum skipped: --fast)
+✓ Python packages: numpy, rapidfuzz, textstat, yaml, psutil, rich, nltk
+✓ Reading-level dictionary: CMU dictionary found (offline)
+✓ Free RAM: 8417 MB available
+! CPU temperature: cannot read (no vcgencmd or thermal zone)
+! Throttling: cannot check (no vcgencmd: not a Raspberry Pi?)
+! CPU governor: cannot read (no cpufreq on this system)
+! Network: default route via eth0
+    fix: For the demo, turn Wi-Fi off and unplug Ethernet: Kalike needs no network.
+
+READY: 0 problem(s), 4 warning(s).
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Kalike  offline study companion                                                                  │
+│ Model: qwen3_17b (8da4w)   Threads: 4   Host: laptop                                             │
+│ Inference: on this device (ExecuTorch, XNNPACK, CPU)   NETWORK ON ✗ (default route via eth0):    │
+│ turn Wi-Fi off for the demo                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────── SUMMARY  (for Class 9) ─────────────────────────────────────╮
+│ The cell membrane is a thin layer around the cell. Plant cells have a strong wall outside the    │
+│ membrane. This wall is made of a material called cellulose. Plant cells have one big empty       │
+│ space, while animal cells have smaller ones.                                                     │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────── QUIZ ──────────────────────────────────────────────╮
+│ 1. Recall                                                                                        │
+│    What is the cell membrane's function?                                                         │
+│                                                                                                  │
+│ 2. Fill in the blank                                                                             │
+│    The cell has a jelly-like substance called ____.                                              │
+│                                                                                                  │
+│ 3. True or false                                                                                 │
+│    Mitochondria are organelles that release energy from food.                                    │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────── Answer key ───────────────────────────────────────────╮
+│ 1. It allows only some substances to enter and leave the cell                                    │
+│ 2. cytoplasm                                                                                     │
+│ 3. True                                                                                          │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+          METRICS (measured in this run)          
+┏━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━┓
+┃                       ┃    Summary ┃      Quiz ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━┩
+│ Model (final attempt) │  qwen3_17b │ qwen3_17b │
+│ Model load time       │   61.345 s │   7.808 s │
+│ Time to first token   │    9.696 s │  13.131 s │
+│ Generation speed      │ 11.2 tok/s │ 7.2 tok/s │
+│ Attempts              │          1 │         1 │
+│ Time, all attempts    │     80.0 s │    36.6 s │
+└───────────────────────┴────────────┴───────────┘
+  End-to-end time         116.7 s                         
+  Peak memory (RAM)       1942.8 MB                       
+  Model file qwen3_17b    1148.4 MB                       
+  Grounding (%)           avg 96.0  (100.0, 88.0, 100.0)  
+Reading level: Class 6 → Class 4   (Flesch-Kincaid 6.1 → 4.2; 264 → 41 words; 12.0 → 10.2 words per 
+sentence)
+Logged to results/runs.jsonl as run 56112db6e705.

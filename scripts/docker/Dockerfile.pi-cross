@@ -1,0 +1,15 @@
+# Cross-compile environment for Raspberry Pi OS (64-bit).
+# Debian 12 "bookworm" = the base of Raspberry Pi OS Bookworm, so Debian's aarch64 cross toolchain links
+# against the same GLIBC (2.36) and libstdc++ (GCC 12) as the Pi. Binaries built here also run on the
+# newer Raspberry Pi OS Trixie (GLIBC 2.41), because GLIBC is backward compatible.
+#
+# Bookworm's own CMake (3.25) is too old for ExecuTorch 1.6.0 ($<BUILD_LOCAL_INTERFACE:...> needs 3.26),
+# so build_runner_pi.sh mounts the laptop's pip CMake 4.4.4 (a self-contained manylinux binary) at
+# /opt/cmake instead of installing one here.
+FROM debian:bookworm
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential g++-aarch64-linux-gnu gcc-aarch64-linux-gnu binutils-aarch64-linux-gnu \
+        cmake ninja-build git ca-certificates file patchelf \
+        python3 python3-yaml python3-typing-extensions \
+    && rm -rf /var/lib/apt/lists/*

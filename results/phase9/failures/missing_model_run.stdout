@@ -1,0 +1,183 @@
+{
+  "lesson": {
+    "run_id": "d1e9e841b613",
+    "passage_id": "04",
+    "grade": 9,
+    "passed": true,
+    "key_sentences": [
+      "The cell membrane is the thin outer covering of the cell.",
+      "Plant cells and animal cells are not exactly alike.",
+      "A plant cell has a rigid cell wall outside its cell membrane.",
+      "The cell wall is made of cellulose and gives the plant cell its shape.",
+      "Plant cells usually have one large central vacuole, while animal cells have small vacuoles or none at all."
+    ],
+    "summary": "The cell membrane is the outer covering of a cell. Plant cells and animal cells are not exactly alike. Plant cells have a rigid cell wall. The cell wall is made of cellulose. Plant cells usually have one large central vacuole.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "What is the smallest unit of life that can carry out all the activities of life?",
+        "answer": "cells"
+      },
+      {
+        "type": "fill_blank",
+        "q": "The cell membrane is the ____ outer covering of the cell.",
+        "answer": "thick"
+      },
+      {
+        "type": "true_false",
+        "q": "The nucleus is usually found near the centre of the cell.",
+        "answer": "True"
+      }
+    ],
+    "grounding": [
+      100.0,
+      85.7,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 2,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 43.107,
+      "stats": {
+        "model_load_s": 3.358,
+        "ttft_s": 5.193,
+        "prefill_s": 5.193,
+        "inference_s": 8.795,
+        "prefill_tok_s": 41.4019,
+        "decode_tok_s": 13.6036,
+        "prompt_tokens": 215,
+        "generated_tokens": 49
+      },
+      "peak_rss_mb": 1631.7
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 3,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          85.7,
+          100.0
+        ],
+        "notes": []
+      },
+      "wall_time_s": 77.325,
+      "stats": {
+        "model_load_s": 2.74,
+        "ttft_s": 11.778,
+        "prefill_s": 11.778,
+        "inference_s": 21.544,
+        "prefill_tok_s": 60.4517,
+        "decode_tok_s": 9.83002,
+        "prompt_tokens": 712,
+        "generated_tokens": 96
+      },
+      "peak_rss_mb": 1631.7
+    },
+    "fallback_log": [
+      "summary: skipped qwen3_17b: model file for 'qwen3_17b' not found: /root/kalike/tests/torture/sim_tmp/missing_model/models/does_not_exist.pte. Fix: export or download it (see docs/PHASE1_NOTES.md), or correct the path in config.yaml.",
+      "quiz: skipped qwen3_17b: model file for 'qwen3_17b' not found: /root/kalike/tests/torture/sim_tmp/missing_model/models/does_not_exist.pte. Fix: export or download it (see docs/PHASE1_NOTES.md), or correct the path in config.yaml."
+    ],
+    "total_wall_time_s": 120.467,
+    "question_models": [
+      "llama32_1b",
+      "llama32_1b",
+      "llama32_1b"
+    ],
+    "models_used": [
+      "llama32_1b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T03:49:32+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "d1e9e841b613",
+    "passage_id": "04",
+    "grade": 9,
+    "passed": true,
+    "models": [
+      "llama32_1b"
+    ],
+    "question_models": [
+      "llama32_1b",
+      "llama32_1b",
+      "llama32_1b"
+    ],
+    "quantisation": {
+      "llama32_1b": "spinquant_int4_eo8"
+    },
+    "pte_mb": {
+      "llama32_1b": 1083.3
+    },
+    "threads": 4,
+    "summary": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 2,
+      "generation_s": 43.1,
+      "model_load_s": 3.358,
+      "ttft_s": 5.193,
+      "decode_tok_s": 13.6,
+      "prompt_tokens": 215,
+      "generated_tokens": 49,
+      "peak_rss_mb": 1631.7
+    },
+    "quiz": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 3,
+      "generation_s": 77.3,
+      "model_load_s": 2.74,
+      "ttft_s": 11.778,
+      "decode_tok_s": 9.8,
+      "prompt_tokens": 712,
+      "generated_tokens": 96,
+      "peak_rss_mb": 1631.7
+    },
+    "end_to_end_s": 120.5,
+    "peak_rss_mb": 1631.7,
+    "grounding": [
+      100.0,
+      85.7,
+      100.0
+    ],
+    "grounding_avg": 95.2,
+    "readability": {
+      "passage": {
+        "fk_grade": 6.1,
+        "words": 264,
+        "sentences": 22,
+        "avg_sentence_words": 12.0,
+        "class_level": 6
+      },
+      "summary": {
+        "fk_grade": 4.3,
+        "words": 41,
+        "sentences": 5,
+        "avg_sentence_words": 8.2,
+        "class_level": 4
+      },
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

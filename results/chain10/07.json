@@ -1,0 +1,187 @@
+{
+  "lesson": {
+    "run_id": "ea81c35d6b07",
+    "passage_id": "07",
+    "grade": 7,
+    "passed": true,
+    "key_sentences": [
+      "This rain is brought by the south-west monsoon winds.",
+      "These winds blow from the south-west, so they are called the south-west monsoon.",
+      "The land on the other side of the mountains gets much less rain.",
+      "Such an area is called a rain-shadow area.",
+      "It gets very heavy rain because the moist winds from the Bay of Bengal are forced to rise over the Khasi Hills."
+    ],
+    "summary": "This rain comes from the south-west monsoon winds. These winds come from the south-west and are called the monsoon. The land on the other side of the mountains gets little rain.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "When does the monsoon usually reach the coast of Kerala?",
+        "answer": "around 1 June"
+      },
+      {
+        "type": "fill_blank",
+        "q": "The word 'monsoon' comes from the Arabic word 'mausim', which means ____.",
+        "answer": "season"
+      },
+      {
+        "type": "recall",
+        "q": "What is the approximate time the monsoon brings rain to India?",
+        "answer": "from June to September"
+      }
+    ],
+    "grounding": [
+      100.0,
+      87.1,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 10.983,
+      "stats": {
+        "model_load_s": 3.907,
+        "ttft_s": 3.668,
+        "prefill_s": 3.668,
+        "inference_s": 6.446,
+        "prefill_tok_s": 55.8888,
+        "decode_tok_s": 14.3988,
+        "prompt_tokens": 205,
+        "generated_tokens": 40
+      },
+      "peak_rss_mb": 1942.7
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 4,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          100.0,
+          87.1,
+          100.0
+        ],
+        "notes": [
+          "Assembled from valid questions across 4 attempts (written by: qwen3_17b, qwen3_17b, llama32_1b)."
+        ]
+      },
+      "wall_time_s": 106.66,
+      "stats": {
+        "model_load_s": 2.402,
+        "ttft_s": 10.025,
+        "prefill_s": 10.025,
+        "inference_s": 17.318,
+        "prefill_tok_s": 68.6284,
+        "decode_tok_s": 14.5345,
+        "prompt_tokens": 688,
+        "generated_tokens": 106
+      },
+      "peak_rss_mb": 1942.9
+    },
+    "fallback_log": [
+      "quiz: qwen3_17b failed after 3 attempt(s): Questions 1 and 3 are near-duplicates."
+    ],
+    "total_wall_time_s": 117.652,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "models_used": [
+      "qwen3_17b",
+      "llama32_1b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-12T15:13:09+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "ea81c35d6b07",
+    "passage_id": "07",
+    "grade": 7,
+    "passed": true,
+    "models": [
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w",
+      "llama32_1b": "spinquant_int4_eo8"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4,
+      "llama32_1b": 1083.3
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 11.0,
+      "model_load_s": 3.907,
+      "ttft_s": 3.668,
+      "decode_tok_s": 14.4,
+      "prompt_tokens": 205,
+      "generated_tokens": 40,
+      "peak_rss_mb": 1942.7
+    },
+    "quiz": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 4,
+      "generation_s": 106.7,
+      "model_load_s": 2.402,
+      "ttft_s": 10.025,
+      "decode_tok_s": 14.5,
+      "prompt_tokens": 688,
+      "generated_tokens": 106,
+      "peak_rss_mb": 1942.9
+    },
+    "end_to_end_s": 117.7,
+    "peak_rss_mb": 1942.9,
+    "grounding": [
+      100.0,
+      87.1,
+      100.0
+    ],
+    "grounding_avg": 95.7,
+    "readability": {
+      "passage": {
+        "fk_grade": 4.7,
+        "words": 279,
+        "sentences": 22,
+        "avg_sentence_words": 12.7,
+        "class_level": 5
+      },
+      "summary": {
+        "fk_grade": 2.9,
+        "words": 31,
+        "sentences": 3,
+        "avg_sentence_words": 10.3,
+        "class_level": 3
+      }
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

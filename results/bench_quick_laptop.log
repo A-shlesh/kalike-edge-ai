@@ -1,0 +1,17 @@
+Bench on laptop: 4 lessons = 2 passages × 2 models × 1 thread settings × 1 repeats.
+Estimated time: about 5 min (llama32_1b: 62 s/lesson (median of 2 earlier runs); qwen3_17b: 90 s/lesson (no earlier 
+runs, assumed)).
+Passages: 01.txt (Class 6), 02.txt (Class 5)
+[1/4] 01.txt llama32_1b 4t rep 1: FAIL, 68.0 s
+[2/4] 01.txt qwen3_17b 4t rep 1: pass, 44.4 s
+[3/4] 02.txt llama32_1b 4t rep 1: FAIL, 79.3 s
+[4/4] 02.txt qwen3_17b 4t rep 1: pass, 68.9 s
+
+| Model | Quant | Threads | .pte MB | Load s | TTFT s | tok/s | End-to-end s | Peak RAM MB | Grounding avg | First-try 
+pass % | Pass % | FK grade drop | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| llama32_1b | spinquant_int4_eo8 | 4 | 1083.3 | 6.31 | 2.88 | 17.45 | 73.65 | 1631.7 | 74.0 | 0 | 0 | 0.45 | 2 |
+| qwen3_17b | 8da4w | 4 | 1148.4 | 7.84 | 3.5 | 12.0 | 56.65 | 1942.8 | 100.0 | 50 | 100 | -0.45 | 2 |
+
+Results written to /root/kalike/results/results_20261112-143049.md
+exit=0

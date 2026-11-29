@@ -1,0 +1,47 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Kalike  offline study companion                                                                  │
+│ Model: llama32_1b (spinquant_int4_eo8), qwen3_17b (8da4w)   Threads: 4   Host: laptop            │
+│ Inference: on this device (ExecuTorch, XNNPACK, CPU)   NETWORK ON ✗ (default route via eth0):    │
+│ turn Wi-Fi off for the demo                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────── SUMMARY  (for Class 6) ─────────────────────────────────────╮
+│ Plants make their own food from sunlight and water. They need carbon dioxide from the air to     │
+│ make food. Plants use sunlight to make a simple sugar called glucose. This process is called     │
+│ photosynthesis.                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────── QUIZ ──────────────────────────────────────────────╮
+│ 1. Recall                                                                                        │
+│    What is the process by which green plants make their own food called?                         │
+│                                                                                                  │
+│ 2. Fill in the blank                                                                             │
+│    Photosynthesis takes place mainly in the ____.                                                │
+│                                                                                                  │
+│ 3. True or false                                                                                 │
+│    Plants use some of the glucose at once for energy.                                            │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────── Answer key ───────────────────────────────────────────╮
+│ 1. photosynthesis                                                                                │
+│ 2. leaves                                                                                        │
+│ 3. True                                                                                          │
+│                                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+          METRICS (measured in this run)           
+┏━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃                       ┃    Summary ┃       Quiz ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│ Model (final attempt) │ llama32_1b │  qwen3_17b │
+│ Model load time       │    2.382 s │     3.99 s │
+│ Time to first token   │    2.906 s │   11.179 s │
+│ Generation speed      │ 19.1 tok/s │ 10.7 tok/s │
+│ Attempts              │          1 │          4 │
+│ Time, all attempts    │      7.6 s │     80.5 s │
+└───────────────────────┴────────────┴────────────┘
+  End-to-end time          88.1 s                            
+  Peak memory (RAM)        1942.8 MB                         
+  Model file llama32_1b    1083.3 MB                         
+  Model file qwen3_17b     1148.4 MB                         
+  Grounding (%)            avg 100.0  (100.0, 100.0, 100.0)  
+Reading level: Class 6 → Class 4   (Flesch-Kincaid 6.1 → 4.4; 234 → 34 words; 10.6 → 8.5 words per 
+sentence)
+Logged to results/runs.jsonl as run 624e27f21ed7.

@@ -1,0 +1,188 @@
+{
+  "lesson": {
+    "run_id": "bd8f06baef77",
+    "passage_id": "t4_bulleted_list",
+    "grade": 5,
+    "passed": true,
+    "key_sentences": [
+      "Water that looks clear can still have germs in it.",
+      "Filtering: Pour the water through a clean cloth or a water filter.",
+      "Storing: Keep drinking water in a clean container with a lid.",
+      "Wet your hands with clean water.",
+      "Rinse with clean water and dry with a clean cloth."
+    ],
+    "summary": "Water can have germs even if it looks clear. Pour water through a cloth or filter. Keep water in a clean container with a lid. Wash hands with clean water and dry with a cloth.",
+    "questions": [
+      {
+        "type": "recall",
+        "q": "What is the purpose of boiling water?",
+        "answer": "To kill most germs."
+      },
+      {
+        "type": "recall",
+        "q": "What is one way to make water safe to drink?",
+        "answer": "Boiling"
+      },
+      {
+        "type": "true_false",
+        "q": "Washing hands with soap before eating and after using the toilet is one of the best ways to stop the spread of disease.",
+        "answer": "True"
+      }
+    ],
+    "grounding": [
+      94.4,
+      100.0,
+      100.0
+    ],
+    "summary_step": {
+      "passed": true,
+      "model": "qwen3_17b",
+      "attempts": 1,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [],
+        "notes": []
+      },
+      "wall_time_s": 10.756,
+      "stats": {
+        "model_load_s": 3.661,
+        "ttft_s": 3.391,
+        "prefill_s": 3.391,
+        "inference_s": 6.412,
+        "prefill_tok_s": 55.4409,
+        "decode_tok_s": 14.5647,
+        "prompt_tokens": 188,
+        "generated_tokens": 44
+      },
+      "peak_rss_mb": 1942.7
+    },
+    "quiz_step": {
+      "passed": true,
+      "model": "llama32_1b",
+      "attempts": 4,
+      "report": {
+        "passed": true,
+        "issues": [],
+        "codes": [],
+        "grounding": [
+          94.4,
+          100.0,
+          100.0
+        ],
+        "notes": [
+          "Assembled from valid questions across 4 attempts (written by: qwen3_17b, qwen3_17b, llama32_1b)."
+        ]
+      },
+      "wall_time_s": 116.488,
+      "stats": {
+        "model_load_s": 20.688,
+        "ttft_s": 9.942,
+        "prefill_s": 9.942,
+        "inference_s": 20.606,
+        "prefill_tok_s": 59.143,
+        "decode_tok_s": 15.1913,
+        "prompt_tokens": 588,
+        "generated_tokens": 162
+      },
+      "peak_rss_mb": 1942.8
+    },
+    "fallback_log": [
+      "quiz: qwen3_17b failed after 3 attempt(s): Question 2 is fill_blank but has 0 blanks; needs exactly one ____.; Question 3 is not supported by the passage (grounding 55.2 < 80)."
+    ],
+    "total_wall_time_s": 127.253,
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "models_used": [
+      "qwen3_17b",
+      "llama32_1b"
+    ]
+  },
+  "metrics": {
+    "timestamp": "2026-11-13T03:01:22+00:00",
+    "phase": "5-lesson",
+    "host": "laptop",
+    "host_detail": "x86_64 HP-ENVY",
+    "run_id": "bd8f06baef77",
+    "passage_id": "t4_bulleted_list",
+    "grade": 5,
+    "passed": true,
+    "models": [
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "question_models": [
+      "qwen3_17b",
+      "qwen3_17b",
+      "llama32_1b"
+    ],
+    "quantisation": {
+      "qwen3_17b": "8da4w",
+      "llama32_1b": "spinquant_int4_eo8"
+    },
+    "pte_mb": {
+      "qwen3_17b": 1148.4,
+      "llama32_1b": 1083.3
+    },
+    "threads": 4,
+    "summary": {
+      "model": "qwen3_17b",
+      "passed": true,
+      "attempts": 1,
+      "generation_s": 10.8,
+      "model_load_s": 3.661,
+      "ttft_s": 3.391,
+      "decode_tok_s": 14.6,
+      "prompt_tokens": 188,
+      "generated_tokens": 44,
+      "peak_rss_mb": 1942.7
+    },
+    "quiz": {
+      "model": "llama32_1b",
+      "passed": true,
+      "attempts": 4,
+      "generation_s": 116.5,
+      "model_load_s": 20.688,
+      "ttft_s": 9.942,
+      "decode_tok_s": 15.2,
+      "prompt_tokens": 588,
+      "generated_tokens": 162,
+      "peak_rss_mb": 1942.8
+    },
+    "end_to_end_s": 127.3,
+    "peak_rss_mb": 1942.8,
+    "grounding": [
+      94.4,
+      100.0,
+      100.0
+    ],
+    "grounding_avg": 98.1,
+    "readability": {
+      "passage": {
+        "fk_grade": 4.6,
+        "words": 193,
+        "sentences": 19,
+        "avg_sentence_words": 10.2,
+        "class_level": 5
+      },
+      "summary": {
+        "fk_grade": 2.3,
+        "words": 35,
+        "sentences": 4,
+        "avg_sentence_words": 8.8,
+        "class_level": 2
+      },
+      "error": null
+    },
+    "network": {
+      "offline": false,
+      "checked": true,
+      "detail": "default route via eth0"
+    },
+    "first_try_pass": false
+  }
+}

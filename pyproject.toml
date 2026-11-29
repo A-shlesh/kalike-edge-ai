@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kalike"
+version = "0.1.0"
+description = "Offline summary + quiz assistant for textbook passages (ExecuTorch on Raspberry Pi)"
+requires-python = ">=3.10"
+# Exact pins are in requirements.txt (used for the offline Pi wheelhouse).
+dependencies = ["numpy", "rapidfuzz", "textstat", "pyyaml", "psutil", "rich"]
+
+[project.scripts]
+kalike = "kalike.cli:main"
+
+[tool.setuptools]
+packages = ["kalike"]

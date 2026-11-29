@@ -1,0 +1,16 @@
+Food and nutrients
+
+Our food contains different nutrients. Each nutrient does a different job in the body. The table below shows some nutrients, foods that contain them, and how they help us.
+
+| Nutrient      | Found in                          | What it does                      |
+|---------------|-----------------------------------|-----------------------------------|
+| Carbohydrates | rice, wheat, potatoes, sugar      | give energy                       |
+| Proteins      | dal, eggs, milk, fish, beans      | help the body grow and repair     |
+| Fats          | oil, butter, ghee, nuts           | give energy and keep us warm      |
+| Vitamin C     | oranges, amla, lemons, tomatoes   | protects against infections       |
+| Calcium       | milk, curd, ragi, green vegetables| builds strong bones and teeth     |
+| Iron          | spinach, jaggery, dates, meat     | helps the blood carry oxygen      |
+
+Water and roughage are also important. Water helps to carry nutrients around the body and removes waste. Roughage, found in fruits, vegetables and whole grains, helps the body to digest food.
+
+A diet that has all the nutrients in the right amounts is called a balanced diet. If a person does not get enough of a nutrient for a long time, they can get a deficiency disease. For example, too little iron can cause anaemia, and too little vitamin C can cause scurvy.
