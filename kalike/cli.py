@@ -419,7 +419,9 @@ def cmd_bench(args: argparse.Namespace) -> int:
         config = load_config(args.config)
         models = [m.strip() for m in args.models.split(",")] if args.models else [m.name for m in config.models]
         for name in models:
-            _check_runtime(config, config.model(name).name)
+            model = config.model(name)  # unknown names fail here, even in a dry run
+            if not args.dry_run:  # a dry run only prints the plan, so it needs no runner or model files
+                _check_runtime(config, model.name)
         threads = [4] if args.quick else _int_list(args.threads or str(config.generation.get("threads", 4)))
         repeats = 1 if args.quick else args.repeats
         if repeats < 1:
